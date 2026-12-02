@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:13:15.417Z",
+  "updatedAt": "2026-12-02T22:18:05.704Z",
   "settings": {
     "fromYear": 2020,
     "pageSize": 500,
@@ -398,6 +398,56 @@
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
+      "title": "Establishing ethanol-type fermentation via yeast bioaugmentation combined with pH and organic loading control: Microbial ecology and metabolic pathways.",
+      "titleZh": "",
+      "journal": "Bioresource technology",
+      "targetJournal": "全部收录期刊",
+      "issn": "0960-8524",
+      "eissn": "1873-2976",
+      "year": 2026,
+      "date": "2026-12-01",
+      "authors": "Cheng Y, Zhang J, Shu M, Lin X, Gao M, Wu C.",
+      "doi": "10.1016/j.biortech.2026.136402",
+      "doiUrl": "https://doi.org/10.1016/j.biortech.2026.136402",
+      "pmid": "43119310",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43119310/",
+      "pmcid": "",
+      "abstract": "Ethanol-type fermentation is recognized as an effective strategy to enhance direct interspecies electron transfer in anaerobic digestion. Yet current approaches that require continuous yeast addition to establish ethanol pre-fermentation of food waste increase operational cost and complicate scale-up. In this study, stage-wise pulse yeast addition was combined with pH and organic loading rate control. By analyzing fermentation products, microbial community composition, and key metabolic genes, this study identified the conditions for ethanol accumulation and revealed the associations between dominant taxa and the metabolic potential for ethanol formation. Under unregulated pH (stable around pH 3.2) and an organic loading rate of 21 g VS/(L·d), the system exhibited typical ethanol-type fermentation. Ethanol made up 45.9% of total fermentation products (COD basis), reaching a concentration of 12.2 g COD/L, which was 3.4-4.2 times the value in the other reactors (pH 4, 5, and 6). Microbial community analysis showed that Limosilactobacillus and Saccharomyces were the dominant genera, and their presence coincided with the high ethanol accumulation under strongly acidic conditions. Metagenomic analysis revealed the presence of key alcohol dehydrogenase genes (adh, adhE), suggesting a genetic potential for ethanol formation. Methane potential tests further showed that cumulative CH4 production from the ethanol-type broth was 15.3-35.8% higher than that from the lactate- and butyrate-type broths. This study provides a preliminary in situ fermentation control strategy for resource recovery from food waste.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.biortech.2026.136402",
+      "sourceUrl": "https://doi.org/10.1016/j.biortech.2026.136402",
+      "citationCount": 0,
+      "relevanceScore": 66,
+      "relevanceLevel": "较高相关",
+      "organismKeywords": [
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "代谢工程",
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酵母",
+        "代谢工程",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "代谢工程",
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 56,
+      "translationError": "Translation returned 429",
+      "journalScore": 48,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 17,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
       "title": "Forest-Derived Microbial Communities for Bioinput Production and Lettuce Application.",
       "titleZh": "",
       "journal": "Journal of basic microbiology",
@@ -448,6 +498,55 @@
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
+      "title": "Hydrogel compartmentalization enables flow cytometric selection of engineered yeast producing complex natural products.",
+      "titleZh": "水凝胶区室化使得流式细胞术能够选择生产复杂天然产物的工程酵母。",
+      "journal": "Lab on a chip",
+      "targetJournal": "全部收录期刊",
+      "issn": "1473-0197",
+      "eissn": "1473-0189",
+      "year": 2026,
+      "date": "2026-12-01",
+      "authors": "Dror MJ, Williamson C, Tang Y, Di Carlo D.",
+      "doi": "10.1039/d6lc00434b",
+      "doiUrl": "https://doi.org/10.1039/d6lc00434b",
+      "pmid": "42949021",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42949021/",
+      "pmcid": "",
+      "abstract": "Saccharomyces cerevisiae is a powerful chassis for biosynthesis of plant-derived natural products, but optimizing multi-enzyme pathways remains bottlenecked by the lack of scalable screens for small molecules with weak to no fluorescence. Here we present a colony-level, fluorescence-activated cell sorting (FACS) workflow that converts weak metabolite fluorescence into a robust sorting signal via hydrogel compartmentalization. Single yeast cells are encapsulated into monodisperse, hollow PEG hydrogel microparticles (\"PicoShells\") that support clonal growth in suspension while permitting nutrient and gas exchange. Using the fluorescent properties of serpentine, a monoterpene indole alkaloid (MIA) natural product, we show while single-cell FACS cannot identify producers, PicoShell-encapsulated and grown yeast colonies generate a colony-amplified fluorescence signal suitable for standard FACS, reflecting total per-colony metabolite output. Time-resolved cytometry reveals delayed fluorescence accumulation consistent with production onset, and LC-MS (liquid chromatography-mass spectrometry) analysis of recovered cultures shows that stringent high-fluorescence gates enrich the producer phenotype from defined mixtures. In a spike-in experiment, we achieve up to ∼10-fold enrichment of producer strains by sorting the top 0.1-0.5% fluorescence fraction, highlighting the advantage of hydrogel encapsulation for metabolite-level screening. This approach enables scalable (>30 000 colonies per hour) enrichment of microbial producer phenotypes using a colony-based fluorescence signal without engineered reporter constructs and should generalize to other pathways where intrinsic or derivatized fluorescence can be measured at the colony level.",
+      "abstractZh": "酿酒酵母是植物源性天然产物生物合成的强大基础，但由于缺乏针对弱荧光甚至无荧光的小分子的可扩展筛选，优化多酶途径仍然面临瓶颈。在这里，我们提出了一种集落水平的荧光激活细胞分选 (FACS) 工作流程，可通过水凝胶区室化将微弱的代谢物荧光转换为强大的分选信号。单个酵母细胞被封装在单分散的中空 PEG 水凝胶微粒（“PicoShells”）中，支持悬浮液中的克隆生长，同时允许营养物和气体交换。利用蛇纹石（一种单萜吲哚生物碱 (MIA) 天然产物）的荧光特性，我们表明，虽然单细胞 FACS 无法识别生产者，但 PicoShell 封装和生长的酵母菌落会产生适合标准 FACS 的菌落放大荧光信号，反映每个菌落总代谢物输出。时间分辨细胞术揭示了与生产开始一致的延迟荧光积累，并且对回收的培养物的 LC-MS（液相色谱-质谱法）分析表明严格的高荧光门使生产者 pH 值富集",
+      "url": "https://doi.org/10.1039/d6lc00434b",
+      "sourceUrl": "https://doi.org/10.1039/d6lc00434b",
+      "citationCount": 0,
+      "relevanceScore": 57,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酵母",
+        "酿酒酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酵母",
+        "酿酒酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酵母",
+        "酿酒酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 51,
+      "journalScore": 39,
+      "journalQuartile": "Q3",
+      "journalArticleCount": 1,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
       "title": "Identifying Small Molecule-Nanobody Pairs via Yeast Surface Display.",
       "titleZh": "",
       "journal": "Chembiochem : a European journal of chemical biology",
@@ -490,6 +589,53 @@
       "translationError": "Translation returned 429",
       "journalScore": 37,
       "journalQuartile": "Q3",
+      "journalArticleCount": 1,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "In Vitro Antifungal Activity of Juglans nigra Green Husk Extract Against Candida albicans, and In Silico Analysis of Selected Phytochemicals.",
+      "titleZh": "",
+      "journal": "MicrobiologyOpen",
+      "targetJournal": "全部收录期刊",
+      "issn": "2045-8827",
+      "eissn": "2045-8827",
+      "year": 2026,
+      "date": "2026-12-01",
+      "authors": "Asvar Z, Keymaram M, Mousazadeh M, Lotfali E, Zandieh A, Raiesi O, Getso MI.",
+      "doi": "10.1002/mbo3.70460",
+      "doiUrl": "https://doi.org/10.1002/mbo3.70460",
+      "pmid": "43120861",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43120861/",
+      "pmcid": "",
+      "abstract": "Candidiasis remains a significant clinical challenge, particularly among immunocompromised individuals, due to limited antifungal options and increasing drug resistance. Juglans nigra (black walnut) green husk contains bioactive phytochemicals with potential antimicrobial properties; however, their antifungal mechanisms remain poorly understood. This study evaluated the in vitro antifungal activity of J. nigra green husk extract against Candida albicans ATCC 10231 and investigated the molecular interactions of its major phytochemicals using computational approaches. The extract exhibited limited antifungal activity, with visually determined 50% and 90% growth-inhibition endpoints of 62.5 and 250 mg/mL, respectively, and no detectable hemolysis under the tested conditions. Four major phytochemicals, including feruloylquinic acid, myricetin, santin, and trigalloylglucose, were subjected to adsorption, distribution, metabolism, excretion, and toxicity (ADMET) and toxicity prediction analyses, molecular docking, and molecular dynamics (MD) simulations against two essential fungal targets: lanosterol 14α-demethylase and chitin synthase. ADMET profiling indicated favorable drug-likeness properties for feruloylquinic acid and santin. Molecular docking revealed that trigalloylglucose exhibited the strongest binding affinity toward both targets, with affinities comparable to itraconazole and superior to nikkomycin Z. MD simulations further confirmed the stability of protein-ligand complexes and highlighted extensive hydrogen-bonding and electrostatic interactions, particularly for trigalloylglucose. Collectively, these findings suggest that J. nigra green husk is a potential source of antifungal compounds and identify trigalloylglucose as a promising dual-target inhibitor of fungal ergosterol and chitin biosynthesis pathways, warranting further experimental investigation.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1002/mbo3.70460",
+      "sourceUrl": "https://doi.org/10.1002/mbo3.70460",
+      "citationCount": 0,
+      "relevanceScore": 53,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "念珠菌"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "念珠菌",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "念珠菌"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 49,
+      "translationError": "Translation returned 429",
+      "journalScore": 37,
+      "journalQuartile": "Q4",
       "journalArticleCount": 1,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
@@ -592,6 +738,621 @@
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
+      "title": "Yeast cell factories for recombinant protein production: hosts, processes, and industrial applications.",
+      "titleZh": "",
+      "journal": "Preparative biochemistry & biotechnology",
+      "targetJournal": "全部收录期刊",
+      "issn": "1082-6068",
+      "eissn": "1532-2297",
+      "year": 2026,
+      "date": "2026-12-01",
+      "authors": "Rathore A, Meenal M, Katiyar R.",
+      "doi": "10.1080/10826068.2026.2729251",
+      "doiUrl": "https://doi.org/10.1080/10826068.2026.2729251",
+      "pmid": "43118406",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43118406/",
+      "pmcid": "",
+      "abstract": "Yeast-based expression systems have emerged as versatile and requisite platforms for recombinant protein production, owing to their rapid growth kinetics, ease of genetic manipulation, cost-effective cultivation, scalability, and capacity to perform many eukaryotic post-translational modifications. Amongst the available yeast hosts, Komagataella phaffii (Pichia pastoris) and Saccharomyces cerevisiae remain the most extensively exploited hosts due to their well-established genetic toolkits and proven industrial performance. In addition, numerous non-conventional yeasts including Yarrowia lipolytica, Hansenula polymorpha (Ogataea polymorpha), Kluyveromyces lactis, and Arxula adeninivorans have been gaining increasing attention as alternative production platforms, offering distinct physiological and metabolic advantages for specific biotechnological applications. These systems are now widely employed for manufacturing of biopharmaceuticals, food proteins, industrial enzymes, vaccines, and other high-value biomolecules. This review presents a comprehensive assessment of recombinant protein production in yeast, encompassing host and expression selection criteria, fermentation and bioprocess strategies, as well as downstream processing considerations. Particular emphasis is given to the translation of laboratory-scale innovations into commercially viable industrial manufacturing processes, highlighting the critical role of yeast hosts as robust cell factories for the large-scale production of recombinant proteins across biopharmaceutical, food, and industrial biotechnology sectors.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1080/10826068.2026.2729251",
+      "sourceUrl": "https://doi.org/10.1080/10826068.2026.2729251",
+      "citationCount": 0,
+      "relevanceScore": 65,
+      "relevanceLevel": "较高相关",
+      "organismKeywords": [
+        "酵母",
+        "酿酒酵母",
+        "毕赤酵母",
+        "解脂耶氏酵母",
+        "克鲁维酵母",
+        "多形汉逊酵母",
+        "非传统酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酵母",
+        "酿酒酵母",
+        "毕赤酵母",
+        "解脂耶氏酵母",
+        "克鲁维酵母",
+        "多形汉逊酵母",
+        "非传统酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酵母",
+        "酿酒酵母",
+        "毕赤酵母",
+        "解脂耶氏酵母",
+        "克鲁维酵母",
+        "多形汉逊酵母",
+        "非传统酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 56,
+      "translationError": "Translation returned 429",
+      "journalScore": 47,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 3,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Zinc homeostasis and enrichment in yeasts: current insights into mechanisms, diversity, and bioavailability.",
+      "titleZh": "",
+      "journal": "Applied microbiology and biotechnology",
+      "targetJournal": "全部收录期刊",
+      "issn": "0175-7598",
+      "eissn": "1432-0614",
+      "year": 2026,
+      "date": "2026-12-01",
+      "authors": "Keil C, Grimmer G, Muenzner J, Aulakh SK, Schaumlöffel D, Ralser M, Haase H, Senz M, Maares M.",
+      "doi": "10.1007/s00253-026-14125-0",
+      "doiUrl": "https://doi.org/10.1007/s00253-026-14125-0",
+      "pmid": "43120092",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43120092/",
+      "pmcid": "",
+      "abstract": "Several strategies have been developed to address inadequate dietary zinc intake and deficiency, including food fortification and supplementation. Among the available zinc sources, zinc-enriched yeasts are of particular interest as biologically produced micronutrient carriers. These are commonly characterized by their total zinc content. Yet, this parameter alone provides only limited information on the biological and nutritional properties of the resulting biomass. This review aims to broaden this perspective, outlining that zinc-enriched yeast should instead be understood as a complex and process-dependent system in which cellular homeostasis and localization of zinc, its chemical speciation, and downstream processing, jointly determine functionality of the final product. We integrate current knowledge of zinc uptake, buffering, sequestration, and transcriptional regulation in food-relevant yeasts, such as Saccharomyces cerevisiae and Schizosaccharomyces pombe, with comparative data on zinc enrichment and analytical approaches for resolving its localization and speciation. At high enrichment levels, total cellular zinc may substantially exceed estimated canonical intracellular binding and storage capacities, emphasizing the need to distinguish bioaccumulation from surface-associated or mineral-like zinc deposits. We further explore the prospective fates of zinc speciation during fermentation, processing, and gastrointestinal digestion and how these changes relate to bioaccessibility and intestinal uptake. While current evidence supports zinc-enriched yeast as a viable dietary zinc source, mechanistic links between manufacturing conditions, zinc speciation, and bioavailability remain poorly defined. Elucidating these links will be essential for rational strain and process design, product standardization, and safety assessment. KEY POINTS: • Total zinc content alone does not define zinc-enriched yeast quality • Zinc localization and speciation connect fermentation to nutritional function • Standardization requires linking process conditions to zinc bioavailability.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1007/s00253-026-14125-0",
+      "sourceUrl": "https://doi.org/10.1007/s00253-026-14125-0",
+      "citationCount": 0,
+      "relevanceScore": 61,
+      "relevanceLevel": "较高相关",
+      "organismKeywords": [
+        "酵母",
+        "酿酒酵母",
+        "粟酒裂殖酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酵母",
+        "酿酒酵母",
+        "粟酒裂殖酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酵母",
+        "酿酒酵母",
+        "粟酒裂殖酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 54,
+      "translationError": "Translation returned 429",
+      "journalScore": 45,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 3,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "[Enhanced lipid-lowering activity of huangyatang formula by microbial fermentation and its metabolomic mechanism].",
+      "titleZh": "",
+      "journal": "Zhejiang da xue xue bao. Yi xue ban = Journal of Zhejiang University. Medical sciences",
+      "targetJournal": "全部收录期刊",
+      "issn": "1008-9292",
+      "eissn": "",
+      "year": 2026,
+      "date": "2026-11-30",
+      "authors": "Yu L, Wang H, Lin J, Qiu J, Dou X.",
+      "doi": "10.3724/zdxbyxb-2026-0521",
+      "doiUrl": "https://doi.org/10.3724/zdxbyxb-2026-0521",
+      "pmid": "43108585",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43108585/",
+      "pmcid": "",
+      "abstract": "ObjectivesTo compare the effects of different microbial fermentation treatments on the lipid-lowering activity of Huangyatang formula, a Chinese herbal formula. After identifying the optimal fermentation combination, untargeted metabolomics analysis was performed to elucidate the fermentation-induced changes in the metabolite composition of the formula.MethodsHuangyatang formula, composed of Codonopsis pilosula, dried ginger, Poria cocos, and licorice, was used as the study material. Fermentation was performed with Aspergillus niger ATCC 14916, A. niger CBS 513.88, Saccharomyces boulardii CNCM I-745, and Lactiplantibacillus plantarum ATCC 8014. A high-fat zebrafish larval model induced by egg yolk powder was established, and the lipid-lowering activity of the formula before and after fermentation was evaluated based on changes in hepatic area. Untargeted metabolomics analysis of Huangyatang formula before and after fermentation with A. niger ATCC 14916 was performed using ultra-high-performance liquid chromatography coupled with high-resolution mass spectrometry. Principal component analysis, volcano plots, and hierarchical clustering heatmaps were used to screen differential metabolites. Based on the untargeted metabolomics results, representative differential metabolites were selected for individual validation of their lipid-lowering activity in the egg yolk powder-induced high-fat zebrafish larval model.ResultsThere was no statistically significant difference in hepatic area between the Huangyatang control group and the model control group (P > 0.05). Hepatic area was reduced in all strain-fermented groups (all P A. niger ATCC 14916 or CBS 513.88 extracts alone, or addition of inactivated strains to the unfermented formula, did not significantly reduce hepatic area in high-fat zebrafish larvae (all P > 0.05). Under the established administration and fermentation conditions, the formula fermented with A. niger ATCC 14916 showed the most prominent improvement in hepatic area in the high-fat model. Untargeted metabolomics analysis revealed that fermentation with A. niger ATCC 14916 reshaped the global metabolic profile of Huangyatang formula. Differential metabolites were mainly flavonoids, phenylpropanoids, fatty acids, alkaloids, and triterpenoids. Potential beneficial metabolites, including quercetin, 6-hydroxyluteolin, lobetyolin, glycyrrhetinic acid, poricoic acid B, ergosterol, and 10-shogaol, were increased after fermentation, whereas histamine, certain coumarins, and other risk-related metabolites were reduced. No significant accumulation of typical mycotoxins was detected. Further validation showed that quercetin, glycyrrhetinic acid, poricoic acid B, and linoleic acid attenuated the high-fat-induced increase in hepatic area.ConclusionsMicrobial fermentation enhanced the lipid-lowering activity of Huangyatang formula, with A. niger ATCC 14916 showing the most pronounced effect. The underlying mechanism may involve the fermentation-driven release and enrichment of functional metabolites such as flavonoids, phenolic acids, triterpenoids, and shogaols, as well as the reduction of certain risk-related components.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.3724/zdxbyxb-2026-0521",
+      "sourceUrl": "https://doi.org/10.3724/zdxbyxb-2026-0521",
+      "citationCount": 0,
+      "relevanceScore": 57,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "布拉氏酵母",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "生物制造",
+        "布拉氏酵母",
+        "酵母"
+      ],
+      "matchedYeast": [
+        "布拉氏酵母",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 51,
+      "translationError": "Translation returned 429",
+      "journalScore": 39,
+      "journalQuartile": "Q3",
+      "journalArticleCount": 1,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "CmMYB96-CmMYB7 module represses anthocyanin biosynthesis in response to abscisic acid in chrysanthemum.",
+      "titleZh": "",
+      "journal": "The New phytologist",
+      "targetJournal": "全部收录期刊",
+      "issn": "1469-8137",
+      "eissn": "1469-8137",
+      "year": 2026,
+      "date": "2026-11-30",
+      "authors": "Li M, Fu B, Wang L, Wen X, Song X, Jiang P, Wei Y, Zhao W, Hong Y, Dai S.",
+      "doi": "10.1111/nph.71795",
+      "doiUrl": "https://doi.org/10.1111/nph.71795",
+      "pmid": "43114647",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43114647/",
+      "pmcid": "",
+      "abstract": "Anthocyanin biosynthesis is tightly regulated by both developmental cues and phytohormone signaling. Although abscisic acid (ABA) is widely recognized as promoting pigment accumulation during fruit ripening, its regulatory role in flower coloration has not yet been systematically elucidated. In this study, we identified CmMYB7 as a positive regulator of anthocyanin biosynthesis in Chrysanthemum × morifolium (Ramat.) Hemsl. that directly activates the expression of CmF3H, CmF3'H, and CmANS. Through weighted gene co-expression network analysis of transcriptomic data from CmMYB7-overexpressing (OE) and control plants, combined with yeast one-hybrid screening, we identified a candidate transcription factor, CmMYB96, which directly binds to the promoter of CmMYB7 and represses its expression. Overexpression of CmMYB96 reduced anthocyanin accumulation in chrysanthemum ray florets and tobacco corollas, whereas RNA interference-mediated suppression of CmMYB96 significantly increased anthocyanin levels, indicating that CmMYB96 functions as a negative regulator of anthocyanin biosynthesis. Furthermore, CmMYB96 expression was significantly induced by exogenous ABA treatment, concomitant with a reduction in anthocyanin accumulation. We also demonstrated that CmABF, a downstream component of ABA signaling, directly binds to the CmMYB96 promoter and activates its transcription. Taken together, our results reveal an ABA-responsive CmMYB96-CmMYB7 regulatory module that negatively regulates anthocyanin biosynthesis in chrysanthemum, providing new insights into hormone-mediated control of floral pigmentation.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1111/nph.71795",
+      "sourceUrl": "https://doi.org/10.1111/nph.71795",
+      "citationCount": 0,
+      "relevanceScore": 57,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "念珠菌",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "生物制造",
+        "念珠菌",
+        "酵母"
+      ],
+      "matchedYeast": [
+        "念珠菌",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 51,
+      "translationError": "Translation returned 429",
+      "journalScore": 39,
+      "journalQuartile": "Q3",
+      "journalArticleCount": 3,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Comparative analysis of spontaneous and Saccharomyces cerevisiae-inoculated fermentation on microbial community dynamics and metabolite profiles of Fuji apple cider.",
+      "titleZh": "",
+      "journal": "Food chemistry",
+      "targetJournal": "全部收录期刊",
+      "issn": "1873-7072",
+      "eissn": "1873-7072",
+      "year": 2026,
+      "date": "2026-11-30",
+      "authors": "Mu Y, Zeng C, Kang S.",
+      "doi": "10.1016/j.foodchem.2026.152459",
+      "doiUrl": "https://doi.org/10.1016/j.foodchem.2026.152459",
+      "pmid": "43112635",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43112635/",
+      "pmcid": "",
+      "abstract": "To explore how starter inoculation shapes cider fermentation, spontaneous and Saccharomyces cerevisiae CICC1023-inoculated fermentations of Fuji apple juice were compared at 0, 5 and 10 d by amplicon sequencing and metabolomics. The inoculated batch consumed 98.0% of fructose and had the highest total polyphenol content (178.0 mg gallic acid equivalents/L) at 10 d, while the spontaneous batch consumed 63.0% and had higher flavonoid content (1076.6 mg rutin equivalents/L). At 10 d, Gluconobacter reached 88% of bacterial reads in both batches. Saccharomyces exceeded 90% of fungal reads after inoculation, whereas the mould Aspergillus dominated spontaneous fermentation at 5 d. Butyl and hexyl acetate were 7-16 times higher in the inoculated batch. Gluconic acid, the main spontaneous fermentation marker, showed a positive correlation with Pantoea (ρ = 0.94). This correlation-based comparison generates testable hypotheses for starter strategies that balance flavour complexity and fermentation efficiency.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.foodchem.2026.152459",
+      "sourceUrl": "https://doi.org/10.1016/j.foodchem.2026.152459",
+      "citationCount": 0,
+      "relevanceScore": 67,
+      "relevanceLevel": "较高相关",
+      "organismKeywords": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酿酒酵母",
+        "酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 57,
+      "translationError": "Translation returned 429",
+      "journalScore": 48,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 20,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Identification and characterization of a novel Kluyveromyces marxianus gene, KTP1, which confers thermotolerance and oxidative stress resistance.",
+      "titleZh": "",
+      "journal": "Journal of bioscience and bioengineering",
+      "targetJournal": "全部收录期刊",
+      "issn": "1389-1723",
+      "eissn": "1347-4421",
+      "year": 2026,
+      "date": "2026-11-30",
+      "authors": "Matsushika A, Suzuki T, Yamada M, Hoshino T.",
+      "doi": "10.1016/j.jbiosc.2026.11.002",
+      "doiUrl": "https://doi.org/10.1016/j.jbiosc.2026.11.002",
+      "pmid": "43109885",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43109885/",
+      "pmcid": "",
+      "abstract": "Thermotolerant yeasts are industrially significant for a variety of bioproduction processes. To identify novel genes involved in thermotolerance, we screened a genomic DNA expression library of the highly thermotolerant yeast Kluyveromyces marxianus for clones conferring high-temperature tolerance to Saccharomyces cerevisiae. Transformation of the host with a specific 1008-bp open reading frame significantly enhanced growth at 41 °C. This novel gene, designated Kluyveromyces thermotolerant protein 1 (KTP1), encodes a functionally uncharacterized protein unique to specific K. marxianus strains that exhibits no significant homology to known proteins. Overexpression of KTP1 in S. cerevisiae improved growth and ethanol production from glucose at elevated temperatures (>41 °C), irrespective of the strain background or plasmid copy number. The KTP1-expressing strain exhibited increased viability under high-temperature conditions compared to the control strain, explaining its superior growth. Furthermore, KTP1 expression increased tolerance to not only high temperatures but also hydrogen peroxide (>1.5 mM), suggesting a role for KTP1 in mitigating intracellular reactive oxygen species induced by high-temperature stress. Phenotypic analyses under various stress conditions including 0.3% acetic acid, 0.1% HCl, 2 M NaCl, 15 mM furfural, and 8% ethanol revealed that KTP1-overexpressing strains outperformed the control, highlighting the gene's contribution to multi-stress tolerance. These results strongly suggest that constitutive expression of KTP1 in S. cerevisiae is highly advantageous for fermentation under industrially relevant stress conditions.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.jbiosc.2026.11.002",
+      "sourceUrl": "https://doi.org/10.1016/j.jbiosc.2026.11.002",
+      "citationCount": 0,
+      "relevanceScore": 61,
+      "relevanceLevel": "较高相关",
+      "organismKeywords": [
+        "克鲁维酵母",
+        "酿酒酵母",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "克鲁维酵母",
+        "酿酒酵母",
+        "酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "克鲁维酵母",
+        "酿酒酵母",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 54,
+      "translationError": "Translation returned 429",
+      "journalScore": 42,
+      "journalQuartile": "Q2",
+      "journalArticleCount": 2,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Metabolic Activity and Viability of Entrapped Saccharomyces cerevisiae Yeast Cells in Sodium Alginate and Agarose Beads: A Comparative Study.",
+      "titleZh": "",
+      "journal": "Biotechnology and applied biochemistry",
+      "targetJournal": "全部收录期刊",
+      "issn": "0885-4513",
+      "eissn": "1470-8744",
+      "year": 2026,
+      "date": "2026-11-30",
+      "authors": "Ocheja OB, Wahid E, Primavera A, Biundo A, Noia MAD, Gupta R, Guaragnella C, Guaragnella N.",
+      "doi": "10.1002/bab.70225",
+      "doiUrl": "https://doi.org/10.1002/bab.70225",
+      "pmid": "43114676",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43114676/",
+      "pmcid": "",
+      "abstract": "Immobilization of microbial cells within biocompatible matrices has been widely explored in modern biotechnology, with applications spanning fermentation, pharmaceuticals, bioenergy, food technology, and environmental sciences. In this study, we compared alginate and agarose as entrapment matrices for S. cerevisiae yeast cells to determine how matrix selection influences cell retention, metabolic performance, and viability over time. Entrapment procedures were optimized for stationary-phase cells of the W303-1B yeast strain, and metabolic fluxes were assessed through glucose consumption and ethanol/glycerol production over time. Viability of the entrapped cells was evaluated via spotting assays under different incubation regimens. Our data demonstrate matrix-dependent differences in metabolic behavior and viability under the tested conditions. Sodium alginate supported faster metabolic kinetics and prolonged viability relative to agarose. These findings contribute to the body of knowledge on the role of entrapment materials in microbial immobilization and pave the way towards the emerging concept of a dynamic and bidirectional relationship between the matrix microenvironment and cellular behavior, which can guide specific selection of materials for diverse biotechnological applications.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1002/bab.70225",
+      "sourceUrl": "https://doi.org/10.1002/bab.70225",
+      "citationCount": 0,
+      "relevanceScore": 57,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酿酒酵母",
+        "酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 51,
+      "translationError": "Translation returned 429",
+      "journalScore": 44,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 3,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Process optimisation of ternary probiotic fermentation of &lt;i&gt;Polygonatum sibiricum&lt;/i&gt; aqueous extracts: compositional shifts, &lt;i&gt;in‑vitro&lt;/i&gt; biocompatibility and bioactivities.",
+      "titleZh": "",
+      "journal": "Natural product research",
+      "targetJournal": "全部收录期刊",
+      "issn": "1478-6419",
+      "eissn": "1478-6427",
+      "year": 2026,
+      "date": "2026-11-30",
+      "authors": "Zhang HE, Wang DD, Liu LP.",
+      "doi": "10.1080/14786419.2026.2768913",
+      "doiUrl": "https://doi.org/10.1080/14786419.2026.2768913",
+      "pmid": "43109930",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43109930/",
+      "pmcid": "",
+      "abstract": "Raw rhizome of Polygonatum sibiricum (PS) contains abundant bioactive constituents, yet rigid cell walls and endogenous irritant components limit its direct application. In this work, a ternary probiotic consortium (Saccharomyces cerevisiae, Lactobacillus plantarum and Bacillus subtilis, mass ratio 1:1:1) was constructed for PS biotransformation. Fermentation was optimized by Box‑Behnken response‑surface methodology using DPPH radical‑scavenging activity as the response. With a fixed solid-liquid ratio of 1:10 (w/v), the optimal conditions were 3% (v/v) inoculation, 35 °C and 3 d incubation. Fermentation increased total flavonoids, polyphenols and saponins by 57.94%, 33.21% and 16.36%, while macromolecular polysaccharides decreased by 38.24%. The fermented broth exhibited satisfactory biocompatibility at ≤1 mg·mL-1 and multiple bioactivities: intracellular antioxidant protection, inhibition of hyaluronidase and tyrosinase, reduced LPS‑induced TNF‑α and IL‑6 release, and accelerated keratinocyte migration. This mixed‑culture fermentation remodels PS phytochemical profiles and provides experimental evidence for the high-value bioprocessing of this edible medicinal plant.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1080/14786419.2026.2768913",
+      "sourceUrl": "https://doi.org/10.1080/14786419.2026.2768913",
+      "citationCount": 0,
+      "relevanceScore": 57,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "生物制造",
+        "酿酒酵母",
+        "酵母"
+      ],
+      "matchedYeast": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 51,
+      "translationError": "Translation returned 429",
+      "journalScore": 39,
+      "journalQuartile": "Q3",
+      "journalArticleCount": 1,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Yeast proteostasis and cellular condensates in response to weak organic acids.",
+      "titleZh": "",
+      "journal": "Bioscience, biotechnology, and biochemistry",
+      "targetJournal": "全部收录期刊",
+      "issn": "0916-8451",
+      "eissn": "1347-6947",
+      "year": 2026,
+      "date": "2026-11-30",
+      "authors": "Yoshiyama H, Tanaka S, Izawa S.",
+      "doi": "10.1093/bbb/zbag183",
+      "doiUrl": "https://doi.org/10.1093/bbb/zbag183",
+      "pmid": "43111332",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43111332/",
+      "pmcid": "",
+      "abstract": "Weak organic acids, such as acetic and sorbic acids, are widely used food preservatives and major stressors that inhibit yeast growth and fermentation. Although their antifungal mechanisms have traditionally been attributed to intracellular acidification and ATP depletion, recent studies reveal that these acids perturb the yeast proteostasis network. Both acetic and sorbic acids trigger global translational repression and proteasome inhibition, accompanied by the formation of distinct membraneless cellular condensates. These condensates include stress granules, eIF2B condensates, and proteasome storage granules. Notably, the induction kinetics and concentrations required for condensate formation, along with their morphological traits, vary markedly between the two acids, suggesting their distinct intracellular effects. This minireview summarizes recent advances in understanding how weak organic acids modulate yeast proteostasis and macromolecular condensation, offering crucial insights for optimizing industrial fermentation and food preservation technologies.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1093/bbb/zbag183",
+      "sourceUrl": "https://doi.org/10.1093/bbb/zbag183",
+      "citationCount": 0,
+      "relevanceScore": 53,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 49,
+      "translationError": "Translation returned 429",
+      "journalScore": 42,
+      "journalQuartile": "Q2",
+      "journalArticleCount": 4,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Yeast-Fermented Rice Bran Improves Growth Performance, Feed Efficiency, and Profitability of Broilers Under Choice Feeding.",
+      "titleZh": "",
+      "journal": "Food science & nutrition",
+      "targetJournal": "全部收录期刊",
+      "issn": "2048-7177",
+      "eissn": "2048-7177",
+      "year": 2026,
+      "date": "2026-11-29",
+      "authors": "Islam MR, Rahman MA, Aktar J, Al-Mamun M, Islam KMS.",
+      "doi": "10.1002/fsn3.72566",
+      "doiUrl": "https://doi.org/10.1002/fsn3.72566",
+      "pmid": "43115321",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43115321/",
+      "pmcid": "",
+      "abstract": "The present study investigated the effects of rice bran (RB) fermented with a commercial instant dry yeast containing Saccharomyces cerevisiae on the growth performance, feed efficiency, and economic returns of broilers when the fermented RB was offered separately alongside a standard corn-soybean diet. RB from BRRI Dhan49 was combined with 5.0% (dry matter [DM] basis) commercial baker's yeast (S. cerevisiae), hydrated at a 1:1 ratio, and fermented anaerobically for 48 h at ambient temperature. The fermented RB was either sun-dried or maintained in a moist state for feeding. A total of 240 Indian River day-old chicks were randomly assigned to four dietary groups consisting of: (1) control diet; (2) control diet plus unfermented RB; (3) control diet plus dried fermented RB; and (4) control diet plus moist fermented RB. Each group comprised three cages, with 20 birds per cage (60 birds per group); cage means were used as the experimental units for statistical analysis. The control diet contained 20.55% crude protein and 2950 kcal metabolizable energy/kg. The diets, unfermented RB, and fermented RB were provided separately as dietary choices and offered ad libitum. Feed intake (FI) was calculated daily, whereas body weight was recorded weekly. At the end of 35 days feeding trial, blood samples were collected from 10 birds per group, randomly selected from birds whose body weights were closest to the respective group mean. Fermentation improved the nutritional value of RB: crude protein increased from 15.86% in unfermented RB to 20.47% in dried fermented RB and 21.03% in moist fermented RB, while ash content increased from 9.13% to 10.38% and 10.76%, respectively. Under the choice-feeding condition, birds consumed less unfermented RB (4.53 g DM/bird) than dried or moist fermented RB (543.5 and 232.0 g DM/bird, respectively; p = 0.000), whereas total FI was similar among groups (1853-1897 g/bird). Growth performance was substantially improved in the fermented RB groups (p = 0.004). Birds in the dried and moist fermented RB groups gained 1096 g and 1112 g, respectively, representing a 10%-12% increase over the control (993 g) and unfermented RB (998 g) groups. The feed conversion ratio (feed/weight gain) was significantly (p = 0.000) superior in both fermented RB groups (1.70) to that of the control group (1.89). Management cost did not differ among groups; however profit per kilogram of live weight gain was doubled in the fermented RB groups (USD 0.160-0.180) compared with the control and unfermented RB groups (USD 0.080-0.090; p = 0.000). Blood protein and mineral indices did not differ among groups (p ≥ 0.130). Yeast fermentation improved the nutritional value of RB, while both dried and moist fermented RB enhanced weight gain, feed efficiency, and economic returns relative to unfermented RB and the control diet. Therefore, yeast-fermented RB shows potential as a cost-effective feed resource for broiler production under choice-feeding conditions. Further studies should optimize fermentation conditions and assess nutrient digestibility, gut health, carcass traits, meat quality, and commercial-scale feasibility.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1002/fsn3.72566",
+      "sourceUrl": "https://doi.org/10.1002/fsn3.72566",
+      "citationCount": 0,
+      "relevanceScore": 57,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酵母",
+        "酿酒酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酵母",
+        "酿酒酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酵母",
+        "酿酒酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 51,
+      "translationError": "Translation returned 429",
+      "journalScore": 43,
+      "journalQuartile": "Q2",
+      "journalArticleCount": 3,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Effect of multi-species microbial combinations on feed digestibility during In Vitro rumen fermentation.",
+      "titleZh": "",
+      "journal": "Journal of applied microbiology",
+      "targetJournal": "全部收录期刊",
+      "issn": "1364-5072",
+      "eissn": "1365-2672",
+      "year": 2026,
+      "date": "2026-11-28",
+      "authors": "Anushan V, Tarrah A, LaPointe G.",
+      "doi": "10.1093/jambio/lxag290",
+      "doiUrl": "https://doi.org/10.1093/jambio/lxag290",
+      "pmid": "43109244",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43109244/",
+      "pmcid": "",
+      "abstract": "AimsThis study aimed to identify compatible microbial strain combinations as potential direct-fed microbial (DFM) formulations to enhance in vitro rumen fermentation and digestibility of a monensin-containing total mixed ration (TMR).Methods and resultsIn vitro rumen fermentation trials were performed using the ANKOM gas production system with fresh rumen fluid collected from a fistulated cow maintained on a grass-based diet. Among six Bacillus strains evaluated, Bacillus spizizenii ATCC 6633 (BSP) consistently improved gas production, dry matter digestibility, and total short-chain fatty acid (SCFA) concentrations compared with the control. Five lactic acid bacteria (LAB) strains showed limited individual effects and no significant Bacillus × LAB interactions; however, Lacticaseibacillus casei LL950 (LCA) maintained the benefits of BSP and was selected for further evaluation. The endogenous yeast Pichia kudriavzevii LL2214, selected for its lactate-utilizing capacity under low-pH conditions, further improved gas production (58.60 vs. 75.75 ± 1.91 mL), dry matter digestibility (42.22 vs. 55.22 ± 0.36%), and total SCFA concentrations (33.98 vs. 44.19 ± 1.69 mmol L-1) when combined with BSP and LCA. The selected microbial combination did also increase relative abundance of fibrolytic bacteria and ciliate protozoa compared with the control.ConclusionsSubstantial strain-dependent variation was observed among candidate DFM microorganisms. BSP consistently improved fermentation performance in the presence of monensin, while the addition of LCA and P. kudriavzevii LL2214 resulted in a promising multi-species microbial formulation associated with improved in vitro TMR digestibility. Further investigation is required to validate this strain selection in rumen fluid from multiple donor animals and diets.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1093/jambio/lxag290",
+      "sourceUrl": "https://doi.org/10.1093/jambio/lxag290",
+      "citationCount": 0,
+      "relevanceScore": 57,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "念珠菌",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "生物制造",
+        "念珠菌",
+        "酵母"
+      ],
+      "matchedYeast": [
+        "念珠菌",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 51,
+      "translationError": "Translation returned 429",
+      "journalScore": 42,
+      "journalQuartile": "Q2",
+      "journalArticleCount": 3,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Per-acid undissociated weak-acid load in sourdough: linking organic-acid chemistry to yeast inhibition, leavening and biopreservation.",
+      "titleZh": "",
+      "journal": "Food chemistry",
+      "targetJournal": "全部收录期刊",
+      "issn": "1873-7072",
+      "eissn": "1873-7072",
+      "year": 2026,
+      "date": "2026-11-28",
+      "authors": "Wu Y, Hao Y, Fan H, Xu D, Xu X.",
+      "doi": "10.1016/j.foodchem.2026.152408",
+      "doiUrl": "https://doi.org/10.1016/j.foodchem.2026.152408",
+      "pmid": "43110655",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43110655/",
+      "pmcid": "",
+      "abstract": "Sourdough acids extend the mould-free shelf life of bread but also inhibit leavening yeasts. We compile published data as per-acid undissociated concentrations in the aqueous phase (Cᵢαᵢ), treating their sum only as a secondary descriptor. Three main findings emerge. First, in factorial bread data, undissociated acetic acid was the main determinant of mould-free shelf life, whereas lactic acid acted mainly through pH. Second, sourdough yeasts tolerate acetic acid less well than lactic acid, and limited data suggest that dough fermentation responds at similar or lower undissociated acetic acid concentrations than survival in liquid media. Third, most acetic acid in bread forms after final mixing, during gas production. Acetic acid is therefore the likely shared lever between preservation and leavening. No tolerance mechanism has yet been shown to affect gas production in dough. Starter yeasts should be screened on gas production at the dough's per-acid load, not on survival alone.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.foodchem.2026.152408",
+      "sourceUrl": "https://doi.org/10.1016/j.foodchem.2026.152408",
+      "citationCount": 0,
+      "relevanceScore": 53,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 49,
+      "translationError": "Translation returned 429",
+      "journalScore": 48,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 20,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
       "title": "Recombinant Production of Serratiopeptidase In Yarrowia li​polytica and Its Enhancement Through Statistical Optimisation.",
       "titleZh": "",
       "journal": "Applied biochemistry and biotechnology",
@@ -638,6 +1399,53 @@
       "journalScore": 42,
       "journalQuartile": "Q2",
       "journalArticleCount": 3,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "StMYBATV negatively regulates anthocyanin biosynthesis in potato through the StMYBATV-StAN1-StAN2 regulatory module.",
+      "titleZh": "",
+      "journal": "Plant science : an international journal of experimental plant biology",
+      "targetJournal": "全部收录期刊",
+      "issn": "1873-2259",
+      "eissn": "1873-2259",
+      "year": 2026,
+      "date": "2026-11-28",
+      "authors": "Nie F, Wang S, Ye Y, Song W, Yao S, Dong J, Wu Q, Song B, Zhang H.",
+      "doi": "10.1016/j.plantsci.2026.113616",
+      "doiUrl": "https://doi.org/10.1016/j.plantsci.2026.113616",
+      "pmid": "43109986",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43109986/",
+      "pmcid": "",
+      "abstract": "Anthocyanin accumulation in potato is tightly regulated by the coordinated activities of transcriptional activators and repressors; however, the molecular mechanisms underlying negative regulation remain incompletely understood. In this study, we characterized StMYBATV, an R3-MYB transcription factor, and investigated its role in anthocyanin biosynthesis in potato. Transient overexpression assays in potato leaves showed that StMYBATV markedly attenuated StAN2-induced anthocyanin accumulation. Consistently, stable overexpression of StMYBATV in potato resulted in visibly lighter tuber skin and significantly reduced anthocyanin accumulation, accompanied by broad downregulation of anthocyanin biosynthetic structural genes and bHLH transcription factor StAN1. Dual-luciferase assays further showed that StMYBATV reduced the promoter activities of StCHS, StF3H, StF3'H, and StAN1, and this inhibitory effect may be mediated through interaction with the common MRE (AACCTAA) element present in these promoters. In addition, StMYBATV attenuated StAN2-mediated activation of the StCHS, StCHI, StF3'H, and StDFR promoters. Yeast two-hybrid and bimolecular fluorescence complementation assays demonstrated that StMYBATV interacts with StAN1, while StAN2 also interacts with StAN1. Moreover, luciferase complementation assays showed that the presence of StMYBATV weakened the StAN2-StAN1 interaction. Collectively, these results indicate that StMYBATV negatively regulates anthocyanin biosynthesis by repressing StAN1 expression, interfering with the StAN2-StAN1 transcriptional activation module, and reducing the promoter activities of several anthocyanin biosynthetic genes. These findings define a StMYBATV-StAN1-StAN2 regulatory module and provide new insights into the transcriptional mechanisms that balance anthocyanin accumulation in potato.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.plantsci.2026.113616",
+      "sourceUrl": "https://doi.org/10.1016/j.plantsci.2026.113616",
+      "citationCount": 0,
+      "relevanceScore": 53,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "生物制造",
+        "酵母"
+      ],
+      "matchedYeast": [
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 49,
+      "translationError": "Translation returned 429",
+      "journalScore": 42,
+      "journalQuartile": "Q2",
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -739,6 +1547,103 @@
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
+      "title": "Development of a sequential fermentation strategy using non-Saccharomyces yeast, Saccharomyces cerevisiae, and acetic acid bacteria to improve the flavor and sensory quality of kiwifruit vinegar.",
+      "titleZh": "",
+      "journal": "Food chemistry",
+      "targetJournal": "全部收录期刊",
+      "issn": "1873-7072",
+      "eissn": "1873-7072",
+      "year": 2026,
+      "date": "2026-11-26",
+      "authors": "Zhu X, Guo X, Ren R, Hu K, Liu A, Liu Z, Hu L, Mo H.",
+      "doi": "10.1016/j.foodchem.2026.152216",
+      "doiUrl": "https://doi.org/10.1016/j.foodchem.2026.152216",
+      "pmid": "43118847",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43118847/",
+      "pmcid": "",
+      "abstract": "To improve the flavor and sensory quality of kiwifruit vinegar, four selected non-Saccharomyces yeasts with high ethanol production, commercial Saccharomyces cerevisiae DV10 and the selected Acetobacter pasteurellii C5-1 characterized by high fermentation performance were used in fermentations. Volatile profiles and sensory quality were evaluated through physicochemical and volatile component analysis during fermentation and aging. Vinegars produced by different consortia showed total acid contents of 49.50-54.10 g/L, and eight key aroma-active compounds were identified by ROAV and VIP analyses. The application of non-Saccharomyces yeasts promoted the production of esters, aldehydes, and ketones while reducing acidity after aging. Among them, Torulaspora delbrueckii (Td7) maintained a dominant population during alcoholic fermentation and was associated with enhanced ester accumulation and improved sensory profile after aging. Consequently, the Td7/DV10/C5-1 consortium (VTD) produced vinegar with enhanced fruity, taste, and typicality, demonstrating its potential in the production of improved sensory and volatile profiles kiwifruit vinegar.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.foodchem.2026.152216",
+      "sourceUrl": "https://doi.org/10.1016/j.foodchem.2026.152216",
+      "citationCount": 0,
+      "relevanceScore": 67,
+      "relevanceLevel": "较高相关",
+      "organismKeywords": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酿酒酵母",
+        "酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 57,
+      "translationError": "Translation returned 429",
+      "journalScore": 48,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 20,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Engineering chloramphenicol O-acetyltransferase for de novo tributyrin biosynthesis and AtoDA-coupled short-chain glycerol triester production in Escherichia coli.",
+      "titleZh": "",
+      "journal": "Metabolic engineering",
+      "targetJournal": "全部收录期刊",
+      "issn": "1096-7176",
+      "eissn": "1096-7184",
+      "year": 2026,
+      "date": "2026-11-26",
+      "authors": "Wang Y, Son JW, Kang MK, Wang C, Seo H, Park J, Choi ES, Kim KJ, Kwon M, Kim SW.",
+      "doi": "10.1016/j.ymben.2026.102580",
+      "doiUrl": "https://doi.org/10.1016/j.ymben.2026.102580",
+      "pmid": "43085488",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43085488/",
+      "pmcid": "",
+      "abstract": "Short-chain glycerol triesters are produced industrially by acid-catalyzed esterification of glycerol with the corresponding fatty acid, and microbial ester platforms have addressed long-chain acylglycerols and the acetate series rather than the C3-C5 series. Here we repurposed the Escherichia coli chloramphenicol O-acetyltransferase CATec1 toward short-chain glycerol triester formation via AtoDA-mediated activation of fed short-chain carboxylate sodium salts (C3-C5), and integrated it with a de novo butyryl-CoA module operating without exogenous butyrate for de novo tributyrin (C4) biosynthesis in glycerol-containing M9 minimal medium with 5 g/L yeast extract. Two active-site subsites were engineered in sequential rounds using an AtoDA-coupled, sodium butyrate-fed whole-cell screen. Substituting the acyl-donor pocket (Y33V/F156V) raised whole-cell tributyrin production approximately 4.4-fold. IFD-guided comparison of 1,3-dibutyrin with crystallographic chloramphenicol nominated acceptor-pocket residues, and screening 34 single and combinatorial CATec1 variants identified Phe134 and Val170 as productive targets; combining them raised the 24 h cell-growth-normalized tributyrin titer approximately 4.2-fold. Expressing CATec1_Y33V/F156V/V170L/F134L from a single-plasmid de novo pathway gave 4.87 g/L tributyrin at 72 h, 3.81-fold that of the parent strain at the same nominal glycerol concentration of 30 g/L, with tributyrin as the only quantified butyrin (100.0% of the quantified pool; 1-monobutyrin and 1,3-dibutyrin were not detected) and an apparent yield of 0.198 g/g glycerol consumed. When evaluated in AtoDA-coupled precursor-fed panels, the best 24 h variant in the C3 panel (supplemented with sodium propionate) reached 0.84 g/L tripropionin but declined to 0.14 g/L by 48 h; in the C5 panel (supplemented with sodium valerate), F134I reached 1.86 g/L trivalerin at 48 h, with the preferred parent enzyme differing between the C3 and C5 product series. Together, the whole-cell data support partly separable donor- and acceptor-side engineering effects, and offer a starting point for extending microbial short-chain glycerol triester synthesis beyond tributyrin.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.ymben.2026.102580",
+      "sourceUrl": "https://doi.org/10.1016/j.ymben.2026.102580",
+      "citationCount": 0,
+      "relevanceScore": 53,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "生物制造",
+        "酵母"
+      ],
+      "matchedYeast": [
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 49,
+      "translationError": "Translation returned 429",
+      "journalScore": 50,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 13,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
       "title": "Evaluation of Plant-Derived Antifungal Candidates Targeting Sterol 14α-Demethylase (CYP51): Molecular Docking, Dynamics, and Comparison With Conventional Azole Drugs.",
       "titleZh": "",
       "journal": "International journal of microbiology",
@@ -832,6 +1737,56 @@
       "journalScore": 39,
       "journalQuartile": "Q3",
       "journalArticleCount": 3,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Influence of respiro-fermentative conditions on ethanol reduction and bioactive compounds production by Saccharomyces cerevisiae and non-Saccharomyces wine yeasts.",
+      "titleZh": "",
+      "journal": "International journal of food microbiology",
+      "targetJournal": "全部收录期刊",
+      "issn": "0168-1605",
+      "eissn": "1879-3460",
+      "year": 2026,
+      "date": "2026-11-26",
+      "authors": "Gonzalez-Ramirez M, Cerezo AB, Troncoso AM, Torija MJ, Garcia-Parrilla MC.",
+      "doi": "10.1016/j.ijfoodmicro.2026.112169",
+      "doiUrl": "https://doi.org/10.1016/j.ijfoodmicro.2026.112169",
+      "pmid": "43111023",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43111023/",
+      "pmcid": "",
+      "abstract": "Climate change has led to an increase of 2-3% (v/v) in wine ethanol levels over the last 30 years, negatively impacting wine balance. Among the current strategies to overcome this issue, selecting the best microbiological features is a relevant approach. Redirecting yeast metabolism from fermentation toward respiration provides a biotechnological strategy to convert sugar into biomass instead of ethanol. This study investigated the respiro-fermentative metabolism of Saccharomyces cerevisiae and non-Saccharomyces yeasts (Metschnikowia pulcherrima, Hanseniaspora uvarum, and Torulaspora delbrueckii) under sustained low glucose availability (5 g L-1) to bypass the Crabtree effect. Results indicated that the metabolic pattern of M. pulcherrima was consistent with the most efficient respiratory metabolism among the strains tested, achieving the highest biomass and lowest ethanol production resulting in an ethanol reduction of 3.94% (v/v). Interestingly, while absolute concentrations of bioactive compounds were higher during fermentation, the yields per gram of sugar were significantly superior under respiratory conditions. Red Fruit produced 1.5 times more hydroxytyrosol (HT) and 2.5 times more melatonin (MEL) during respiration, while T. delbrueckii showed yields 1.68 and 2 times higher, respectively. Mechanistically, respiratory conditions may be related to the Pentose Phosphate Pathway (PPP) and can be favored over glycolytic overflow. These findings suggest that managing respiro-fermentative processes can reduce wine alcohol content while simultaneously enhancing its profile in bioactive compounds.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.ijfoodmicro.2026.112169",
+      "sourceUrl": "https://doi.org/10.1016/j.ijfoodmicro.2026.112169",
+      "citationCount": 0,
+      "relevanceScore": 57,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酿酒酵母",
+        "酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 51,
+      "translationError": "Translation returned 429",
+      "journalScore": 47,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 11,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -936,53 +1891,6 @@
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
-      "title": "Engineering chloramphenicol O-acetyltransferase for de novo tributyrin biosynthesis and AtoDA-coupled short-chain glycerol triester production in Escherichia coli.",
-      "titleZh": "",
-      "journal": "Metabolic engineering",
-      "targetJournal": "全部收录期刊",
-      "issn": "1096-7176",
-      "eissn": "1096-7184",
-      "year": 2026,
-      "date": "2026-11-25",
-      "authors": "Wang Y, Son JW, Kang MK, Wang C, Seo H, Park J, Choi ES, Kim KJ, Kwon M, Kim SW.",
-      "doi": "10.1016/j.ymben.2026.102580",
-      "doiUrl": "https://doi.org/10.1016/j.ymben.2026.102580",
-      "pmid": "43085488",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43085488/",
-      "pmcid": "",
-      "abstract": "Short-chain glycerol triesters are produced industrially by acid-catalyzed esterification of glycerol with the corresponding fatty acid, and microbial ester platforms have addressed long-chain acylglycerols and the acetate series rather than the C3-C5 series. Here we repurposed the Escherichia coli chloramphenicol O-acetyltransferase CATec1 toward short-chain glycerol triester formation via AtoDA-mediated activation of fed short-chain carboxylate sodium salts (C3-C5), and integrated it with a de novo butyryl-CoA module operating without exogenous butyrate for de novo tributyrin (C4) biosynthesis in glycerol-containing M9 minimal medium with 5 g/L yeast extract. Two active-site subsites were engineered in sequential rounds using an AtoDA-coupled, sodium butyrate-fed whole-cell screen. Substituting the acyl-donor pocket (Y33V/F156V) raised whole-cell tributyrin production approximately 4.4-fold. IFD-guided comparison of 1,3-dibutyrin with crystallographic chloramphenicol nominated acceptor-pocket residues, and screening 34 single and combinatorial CATec1 variants identified Phe134 and Val170 as productive targets; combining them raised the 24 h cell-growth-normalized tributyrin titer approximately 4.2-fold. Expressing CATec1_Y33V/F156V/V170L/F134L from a single-plasmid de novo pathway gave 4.87 g/L tributyrin at 72 h, 3.81-fold that of the parent strain at the same nominal glycerol concentration of 30 g/L, with tributyrin as the only quantified butyrin (100.0% of the quantified pool; 1-monobutyrin and 1,3-dibutyrin were not detected) and an apparent yield of 0.198 g/g glycerol consumed. When evaluated in AtoDA-coupled precursor-fed panels, the best 24 h variant in the C3 panel (supplemented with sodium propionate) reached 0.84 g/L tripropionin but declined to 0.14 g/L by 48 h; in the C5 panel (supplemented with sodium valerate), F134I reached 1.86 g/L trivalerin at 48 h, with the preferred parent enzyme differing between the C3 and C5 product series. Together, the whole-cell data support partly separable donor- and acceptor-side engineering effects, and offer a starting point for extending microbial short-chain glycerol triester synthesis beyond tributyrin.",
-      "abstractZh": "",
-      "url": "https://doi.org/10.1016/j.ymben.2026.102580",
-      "sourceUrl": "https://doi.org/10.1016/j.ymben.2026.102580",
-      "citationCount": 0,
-      "relevanceScore": 53,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "生物制造",
-        "酵母"
-      ],
-      "matchedYeast": [
-        "酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 49,
-      "translationError": "Translation returned 429",
-      "journalScore": 50,
-      "journalQuartile": "Q1",
-      "journalArticleCount": 13,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
       "title": "Reduced Pollen Number as a Plant Ribosomopathy Phenotype in the Mutants of Ribosome Biogenesis Factor Genes RDP1/MRT4 and YVH1.",
       "titleZh": "",
       "journal": "Plant & cell physiology",
@@ -1075,7 +1983,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 3,
+      "journalArticleCount": 4,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -1330,9 +2238,9 @@
       "included": true,
       "articleScore": 51,
       "translationError": "Translation returned 429",
-      "journalScore": 45,
+      "journalScore": 44,
       "journalQuartile": "Q1",
-      "journalArticleCount": 8,
+      "journalArticleCount": 7,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -1582,7 +2490,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -1630,6 +2538,53 @@
       "journalScore": 37,
       "journalQuartile": "Q4",
       "journalArticleCount": 1,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Dissecting the functional contributions of three Daqu starters to Baijiu fermentation, saccharification, and flavour development: A comparative study under standardised simulated solid-state fermentation conditions.",
+      "titleZh": "",
+      "journal": "Food chemistry",
+      "targetJournal": "全部收录期刊",
+      "issn": "1873-7072",
+      "eissn": "1873-7072",
+      "year": 2026,
+      "date": "2026-11-20",
+      "authors": "Yang Y, Shen YL, Niu MS, Wei Y, Liu WH, Li S, Tong YQ, Wen FL, Xu ZH, Shen CH, Shi JS, Wang ST.",
+      "doi": "10.1016/j.foodchem.2026.152194",
+      "doiUrl": "https://doi.org/10.1016/j.foodchem.2026.152194",
+      "pmid": "43110639",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43110639/",
+      "pmcid": "",
+      "abstract": "To decouple Daqu's role in Baijiu fermentation from uncontrolled environmental interferences, we developed a standardised simulated solid-state fermentation platform coupled with multi-omics analysis. Within this reductionist system, fermentation failed in the absence of Daqu, characterised by abnormal butanoic acid accumulation temporally correlated with Liquorilactobacillus and Lacticaseibacillus, causing a pungent sour off-flavour and poor mouthfeel. Daqu shaped the initial Jiupei microbiota and was associated with sustained sugar supply (e.g., maltose and glucose) and microbial succession, including later enrichment of Saccharomyces. Despite broadly convergent community trajectories after Daqu addition, the three starters showed case-specific patterns. MT1, a medium-temperature Daqu, was associated with higher saccharification, alcohol yield, and sweet-aroma ethyl esters (e.g., ethyl linoleate and ethyl pentanoate). HT1 and HT2, both high-temperature Daqu, were associated with comparatively lighter flavour profiles and more apparent fruity/floral notes. By establishing a decoupled baseline, this study helps define Daqu's downstream roles and functional limits, complementing industrial-scale evaluation.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.foodchem.2026.152194",
+      "sourceUrl": "https://doi.org/10.1016/j.foodchem.2026.152194",
+      "citationCount": 0,
+      "relevanceScore": 53,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "生物制造",
+        "酵母"
+      ],
+      "matchedYeast": [
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 49,
+      "translationError": "Translation returned 429",
+      "journalScore": 48,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -1729,7 +2684,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 10,
+      "journalArticleCount": 11,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -1827,9 +2782,9 @@
       "included": true,
       "articleScore": 45,
       "translationError": "Translation returned 429",
-      "journalScore": 41,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 2,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -1876,7 +2831,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -2073,7 +3028,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 3,
+      "journalArticleCount": 4,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -2469,6 +3424,106 @@
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
+      "title": "&lt;i&gt;STE20&lt;/i&gt; and &lt;i&gt;YPI1&lt;/i&gt; overexpression enhances flocculation and alters pseudohyphal growth-associated signaling proteins in &lt;i&gt;Saccharomyces pastorianus&lt;/i&gt; TUM 34/70.",
+      "titleZh": "",
+      "journal": "Food chemistry. Molecular sciences",
+      "targetJournal": "全部收录期刊",
+      "issn": "2666-5662",
+      "eissn": "2666-5662",
+      "year": 2026,
+      "date": "2026-11-16",
+      "authors": "Seibel K, Ó Cinnéide E, Schmalhaus R, Haensel M, Weiland F.",
+      "doi": "10.1016/j.fochms.2026.100476",
+      "doiUrl": "https://doi.org/10.1016/j.fochms.2026.100476",
+      "pmid": "43107368",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43107368/",
+      "pmcid": "",
+      "abstract": "Lager is the most produced beer style worldwide and makes use of the bottom-fermenting hybrid yeast Saccharomyces pastorianus (S. cerevisiae × S. eubayanus). Previous research showed that flocculation in S. pastorianus, in contrast to the top-fermenting ale yeast S. cerevisiae, is triggered by nitrogen starvation. However, the cellular events leading to flocculation in S. pastorianus are not well characterized. Therefore, we conducted a proteomic screen of S. pastorianus TUM 34/70 and identified the protein kinase Ste20p and protein phosphatase regulatory subunit Ypi1p as higher abundant during flocculation. Overexpression of these genes caused a consistent and strong increase in flocculation rate over the complete duration of beer fermentation. Characterization of Ste20p and Ypi1p via a phospho-proteomics screen showed altered phospho-peptide abundance in proteins whose S. cerevisiae orthologues are involved in pseudohyphal growth. However, in contrast to this, the overexpression of STE20 and YPI1 led instead to the establishment of a flocculation morphology, giving first-time evidence that in S. pastorianus at least parts of the pseudohyphal signaling network are involved for this phenotype.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.fochms.2026.100476",
+      "sourceUrl": "https://doi.org/10.1016/j.fochms.2026.100476",
+      "citationCount": 0,
+      "relevanceScore": 57,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酵母",
+        "酿酒酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酵母",
+        "酿酒酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酵母",
+        "酿酒酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 51,
+      "translationError": "Translation returned 429",
+      "journalScore": 43,
+      "journalQuartile": "Q2",
+      "journalArticleCount": 2,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Coffee biotechnology from yeast-assisted fermentation to spent coffee grounds valorization.",
+      "titleZh": "",
+      "journal": "Frontiers in bioengineering and biotechnology",
+      "targetJournal": "全部收录期刊",
+      "issn": "2296-4185",
+      "eissn": "2296-4185",
+      "year": 2026,
+      "date": "2026-11-16",
+      "authors": "Lee D, Han SM, Kim SM, Sung C, Hwang S, Lee J, Gong G, Ko JK, Um Y, Han SO, Park HJ, Ahn JH.",
+      "doi": "10.3389/fbioe.2026.1995288",
+      "doiUrl": "https://doi.org/10.3389/fbioe.2026.1995288",
+      "pmid": "43115638",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43115638/",
+      "pmcid": "",
+      "abstract": "Coffee fermentation plays a central role in determining coffee quality through the generation of flavor-related metabolites, whereas spent coffee grounds (SCG), the major byproduct of coffee consumption, have emerged as promising renewable feedstocks for sustainable biorefineries. Although controlled coffee fermentation and SCG valorization have attracted increasing attention, these fields have largely evolved independently. This review presents an integrated perspective on coffee biomass utilization by connecting flavor-oriented yeast-assisted coffee fermentation with the post-consumption biological valorization of spent coffee grounds. Particular emphasis is placed on the biochemical mechanisms by which yeasts degrade coffee mucilage and convert mucilage-derived substrates into flavor-related compounds and how fermentation-induced changes may influence coffee aroma after roasting. This mechanistic understanding provides a scientific foundation for the rational development of starter cultures capable of generating targeted sensory profiles tailored to consumer preferences. In addition, recent advances in the microbial and enzymatic valorization of SCG are summarized, including pretreatment-based strategies and the direct biological conversion of untreated SCG. Although these processes occur at distinct stages, shared yeast metabolic pathways provide a biochemical foundation for developing complementary biotechnological applications. By extending coffee biotechnology across the production and consumption chain, this review highlights strategies for increasing coffee value while maximizing the utilization of coffee-derived biomass.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.3389/fbioe.2026.1995288",
+      "sourceUrl": "https://doi.org/10.3389/fbioe.2026.1995288",
+      "citationCount": 0,
+      "relevanceScore": 66,
+      "relevanceLevel": "较高相关",
+      "organismKeywords": [
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造",
+        "代谢工程"
+      ],
+      "mainKeywords": [
+        "酵母",
+        "生物制造",
+        "代谢工程"
+      ],
+      "matchedYeast": [
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造",
+        "代谢工程"
+      ],
+      "included": true,
+      "articleScore": 56,
+      "translationError": "Translation returned 429",
+      "journalScore": 48,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 8,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
       "title": "Disruption of BnPHT5;1a reduces arsenic accumulation through Pi-dependent restriction of arsenate uptake in Brassica napus.",
       "titleZh": "",
       "journal": "Journal of hazardous materials",
@@ -2559,6 +3614,59 @@
       "journalScore": 39,
       "journalQuartile": "Q3",
       "journalArticleCount": 2,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Expression of &lt;i&gt;Ficus carica&lt;/i&gt; ERF80 reduces flavonoid accumulation in fruit.",
+      "titleZh": "",
+      "journal": "Frontiers in plant science",
+      "targetJournal": "全部收录期刊",
+      "issn": "1664-462X",
+      "eissn": "1664-462X",
+      "year": 2026,
+      "date": "2026-11-16",
+      "authors": "Zhai Y, Cui Y, Fan Z, Wang Z, Huang H, Yu G, Chang S, Ma H, Hao R.",
+      "doi": "10.3389/fpls.2026.1991681",
+      "doiUrl": "https://doi.org/10.3389/fpls.2026.1991681",
+      "pmid": "43115157",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43115157/",
+      "pmcid": "",
+      "abstract": "Fruit ripening involves extensive metabolic remodeling that shapes fruit coloration and quality. Flavonoids are important components of this remodeling and change markedly in abundance during ripening. APETALA2/ethylene-responsive factor (AP2/ERF) proteins link ethylene signaling to ripening-associated metabolism, but the roles of fig ERFs in flavonoid accumulation in fruit remain unclear. In this study, we characterized FcERF80, a group VIII ERF containing C-terminal ERF-associated amphiphilic repression (EAR) motifs, and assessed the effects of its heterologous expression on flavonoid accumulation in tomato fruit. FcERF80 expression declined during fig ripening and after ethephon treatment. DNA affinity purification sequencing (DAP-seq) identified 16930 genomic regions recognized by the FcERF80 protein in vitro and revealed enrichment of GCC-box sequences. DAP-seq peaks occurred in promoter and gene body regions of phenylpropanoid- and flavonoid-related genes, including FcHCT, FcDFR, FcC4H, FcCHS, and FcCHI. Yeast two-hybrid assays supported interactions with FcTPL1, FcTPL4, and FcTPL5, whereas deletion of the C-terminal EAR-containing region abolished detectable interactions. Stable heterologous expression of FcERF80 in tomato produced plants with wrinkled petals, orange fruit, and fewer seeds per fruit. Transcriptomic and metabolomic analyses of tomato pericarp revealed coordinated reductions in flavonoid-pathway transcript abundance and metabolite levels. All differentially expressed genes assigned to flavonoid biosynthesis were downregulated. Among the 115 flavonoids selected using VIP and fold-change criteria, 100 showed lower abundance, including naringenin chalcone and naringenin. These results show that heterologous FcERF80 expression alters flavonoid accumulation in tomato fruit and identify candidate molecular interactions for investigating its function in fig.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.3389/fpls.2026.1991681",
+      "sourceUrl": "https://doi.org/10.3389/fpls.2026.1991681",
+      "citationCount": 0,
+      "relevanceScore": 45,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "念珠菌",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "异源表达",
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "念珠菌",
+        "酵母",
+        "异源表达",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "念珠菌",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "异源表达",
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 45,
+      "translationError": "Translation returned 429",
+      "journalScore": 45,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -3000,9 +4108,9 @@
       "included": true,
       "articleScore": 55,
       "translationError": "Translation returned 429",
-      "journalScore": 40,
-      "journalQuartile": "Q3",
-      "journalArticleCount": 2,
+      "journalScore": 42,
+      "journalQuartile": "Q2",
+      "journalArticleCount": 1,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -3126,7 +4234,7 @@
       "doiUrl": "https://doi.org/10.3389/fvets.2026.2009350",
       "pmid": "43104905",
       "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43104905/",
-      "pmcid": "",
+      "pmcid": "PMC13811951",
       "abstract": "IntroductionThis study evaluated the effects of pre-weaning supplementation with Saccharomyces cerevisiae fermentation products (postbiotics) via whole milk on growth performance, rumen fermentation, ruminal microbiota, and immune responses in Holstein calves.MethodsThirty 7-day-old Holstein calves were randomly assigned to three treatments: POST0 (0 g/day), POST35 (3.5 g/day), and POST50 (5 g/day) of S. cerevisiae fermentation products administered via whole milk until weaning at 70 days of age. Growth performance, rumen fermentation characteristics, ruminal microbiota using 16S rRNA gene sequencing, and serum immune parameters were evaluated.Results and discussionPostbiotic supplementation increased withers height (P 3-N concentrations (P P = 0.098), although a significant treatment × age interaction was detected (P P P P > 0.05). Postbiotic supplementation was associated with changes in ruminal bacterial composition, particularly in the relative abundances of Shuttleworthia, Saccharimonadales-related taxa, and the Eubacterium ruminantium group. Postbiotic dose significantly affected serum IgG and IgM concentrations, with significant treatment × age interactions for both immunoglobulins (P P > 0.05). Overall, pre-weaning supplementation with S. cerevisiae fermentation products modulated rumen fermentation and microbial composition and was associated with dose- and age-dependent changes in circulating immunoglobulin concentrations. These findings suggest that S. cerevisiae postbiotics may influence rumen microbial and fermentation characteristics and selected immune-related parameters during the pre-weaning period, although their functional significance requires further investigation.",
       "abstractZh": "",
       "url": "https://doi.org/10.3389/fvets.2026.2009350",
@@ -3386,7 +4494,7 @@
       "pmid": "43020390",
       "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43020390/",
       "pmcid": "",
-      "abstract": "The increasing incidence of opportunistic fungal infections has led to the widespread utilization of azoles, which target lanosterol 14α-demethylase (Erg11), a heme-dependent enzyme essential for ergosterol biosynthesis. Previous studies identified the conserved Dap1 protein as a regulator of Erg11 function. In this study, we investigated Dde1, a fungal protein that physically interacts with Dap1. Deletion of DDE1 in both Saccharomyces cerevisiae and Candida glabrata resulted in increased sensitivity to azoles and iron depletion, together with alterations in sterol composition consistent with impaired Erg11 activity. Checkerboard assays further revealed a synergistic interaction between iron chelation and fluconazole not only in C. glabrata but also in laboratory and virulent isolates of S. cerevisiae. In addition, gene expression analyses showed that iron limitation attenuates the induction of ERG11 and DDE1 in response to azole treatment. Notably, synergism between iron chelation and fluconazole was retained, although at lower antifungal concentrations, in dap1Δ and dde1Δ mutants, indicating that additional factors contribute to this interaction. Although clinical validation is still required, these findings highlight the therapeutic potential of combining azoles with iron chelation and support Dde1 as a promising fungal-specific target for antifungal drug development.",
+      "abstract": "ObjectivesThe increasing incidence of opportunistic fungal infections has led to the widespread utilization of azoles, which target lanosterol 14α-demethylase (Erg11), a haem-dependent enzyme essential for ergosterol biosynthesis. Previous studies identified the conserved Dap1 protein as a regulator of Erg11 function. In this study, we investigated Dde1, a fungal protein that physically interacts with Dap1.Methods and resultsDeletion of DDE1 in both Saccharomyces cerevisiae and Candida glabrata resulted in increased sensitivity to azoles and iron depletion, together with alterations in sterol composition consistent with impaired Erg11 activity. Checkerboard assays further revealed a synergistic interaction between iron chelation and fluconazole not only in C. glabrata but also in laboratory and virulent isolates of S. cerevisiae. In addition, gene expression analyses showed that iron limitation attenuates the induction of ERG11 and DDE1 in response to azole treatment. Notably, synergism between iron chelation and fluconazole was retained, although at lower antifungal concentrations, in dap1Δ and dde1Δ mutants, indicating that additional factors contribute to this interaction.ConclusionsAlthough clinical validation is still required, these findings highlight the therapeutic potential of combining azoles with iron chelation and support Dde1 as a promising fungal-specific target for antifungal drug development.",
       "abstractZh": "",
       "url": "https://doi.org/10.1016/j.ijantimicag.2026.108069",
       "sourceUrl": "https://doi.org/10.1016/j.ijantimicag.2026.108069",
@@ -3578,7 +4686,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -3726,9 +4834,9 @@
       "included": true,
       "articleScore": 47,
       "translationError": "Translation returned 429",
-      "journalScore": 41,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4037,7 +5145,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 3,
+      "journalArticleCount": 4,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4137,7 +5245,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 44,
       "journalQuartile": "Q1",
-      "journalArticleCount": 2,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4252,7 +5360,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 10,
+      "journalArticleCount": 11,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4302,7 +5410,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 11,
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4352,7 +5460,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4449,7 +5557,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4499,7 +5607,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4546,7 +5654,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4705,7 +5813,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4852,7 +5960,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4900,9 +6008,9 @@
       "included": true,
       "articleScore": 51,
       "translationError": "Translation returned 429",
-      "journalScore": 45,
+      "journalScore": 44,
       "journalQuartile": "Q1",
-      "journalArticleCount": 8,
+      "journalArticleCount": 7,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4952,7 +6060,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -5005,7 +6113,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 10,
+      "journalArticleCount": 11,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -5599,7 +6707,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -6609,7 +7717,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -7166,7 +8274,7 @@
       "articleScore": 49,
       "translationError": "Translation returned 429",
       "journalScore": 37,
-      "journalQuartile": "Q4",
+      "journalQuartile": "Q3",
       "journalArticleCount": 1,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
@@ -7267,6 +8375,52 @@
       "journalScore": 32,
       "journalQuartile": "Q4",
       "journalArticleCount": 1,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Assessing microbial resistance to Artocarpus heterophyllus leaf-mediated AgNO3 colloidal aggregates using adaptive laboratory evolution.",
+      "titleZh": "使用适应性实验室进化评估微生物对木菠萝叶介导的 AgNO3 胶体聚集体的抗性。",
+      "journal": "Letters in applied microbiology",
+      "targetJournal": "全部收录期刊",
+      "issn": "0266-8254",
+      "eissn": "1472-765X",
+      "year": 2026,
+      "date": "2026-11-01",
+      "authors": "Fitriyanti M, Geraldi A, Rakhmawati A, Rosalinda K, Fadhilatunnisa N, Hidayat NA, Amadea AE.",
+      "doi": "10.1093/lambio/ovag086",
+      "doiUrl": "https://doi.org/10.1093/lambio/ovag086",
+      "pmid": "42847924",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42847924/",
+      "pmcid": "",
+      "abstract": "Antimicrobial resistance poses a major global health challenge, highlighting the need for alternative antimicrobial strategies. In this study, silver-containing colloidal aggregates were synthesized using an extract from Artocarpus heterophyllus leaves and evaluated for their antimicrobial activity and effects on microbial survival under adaptive conditions. Silver-containing colloidal aggregates were characterized for size, structure, and stability, followed by antimicrobial assessment using Minimum Inhibitory Concentration (MIC) and Minimum Bactericidal/Fungicidal Concentration (MBC/MFC) assays. The synthesized silver-containing colloidal aggregates exhibited an average size of 444.00 ± 32.84 nm, a polydispersity index of 0.81 ± 0.16, and a zeta potential of - 24.28 ± 10.66 mV. Functional group analysis indicated that phytochemicals mediated the reduction of Ag⁺ ions. Antimicrobial activity was observed against Escherichia coli, Staphylococcus aureus, and Candida albicans, with MIC values of 80, 640, and 320 mg l-1, respectively, and MBC/MFC values of 1280 mg l-1 (E. coli and C. albicans) and 5120 mg l-1 (S. aureus). Adaptive laboratory evolution (ALE) experiments under gradually increasing silver-containing colloidal particle concentrations showed a progressive decline in microbial growth, with no detectable survival at higher exposure levels. These findings suggest that silver-containing colloidal aggregates exhibit antimicrobial activity and may limit short-term microbial adaptation under the tested conditions.",
+      "abstractZh": "抗菌素耐药性构成了全球健康的重大挑战，凸显了替代抗菌策略的必要性。在这项研究中，使用木香叶提取物合成了含银胶体聚集体，并评估了其抗菌活性以及在适应条件下对微生物生存的影响。对含银胶体聚集体的尺寸、结构和稳定性进行了表征，然后使用最低抑菌浓度 (MIC) 和最低杀菌/真菌浓度 (MBC/MFC) 测定进行抗菌评估。合成的含银胶体聚集体的平均尺寸为444.00±32.84 nm，多分散指数为0.81±0.16，zeta电位为-24.28±10.66 mV。官能团分析表明植物化学物质介导Ag⁺离子的还原。对大肠杆菌、金黄色葡萄球菌和白色念珠菌具有抗菌活性，MIC 值分别为 80、640 和 320 mg l-1，MBC/MFC 值为 1280 mg l-1（大肠杆菌和白色念珠菌）和 5120 mg l-1（金黄色葡萄球菌）。自适应实验室进化（ALE）实验正在逐步进行",
+      "url": "https://doi.org/10.1093/lambio/ovag086",
+      "sourceUrl": "https://doi.org/10.1093/lambio/ovag086",
+      "citationCount": 0,
+      "relevanceScore": 53,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "念珠菌"
+      ],
+      "technologyKeywords": [
+        "定向进化"
+      ],
+      "mainKeywords": [
+        "定向进化",
+        "念珠菌"
+      ],
+      "matchedYeast": [
+        "念珠菌"
+      ],
+      "matchedSynbio": [
+        "定向进化"
+      ],
+      "included": true,
+      "articleScore": 49,
+      "journalScore": 40,
+      "journalQuartile": "Q3",
+      "journalArticleCount": 2,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -7713,9 +8867,9 @@
       "included": true,
       "articleScore": 49,
       "translationError": "Translation returned 429",
-      "journalScore": 43,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 5,
+      "journalArticleCount": 4,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -7962,9 +9116,9 @@
       "included": true,
       "articleScore": 59,
       "translationError": "Translation returned 429",
-      "journalScore": 41,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 2,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -8719,7 +9873,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -8766,7 +9920,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -8860,9 +10014,9 @@
       "included": true,
       "articleScore": 57,
       "translationError": "Translation returned 429",
-      "journalScore": 45,
+      "journalScore": 44,
       "journalQuartile": "Q1",
-      "journalArticleCount": 8,
+      "journalArticleCount": 7,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9005,7 +10159,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9054,7 +10208,7 @@
       "articleScore": 57,
       "translationError": "Translation returned 429",
       "journalScore": 44,
-      "journalQuartile": "Q1",
+      "journalQuartile": "Q2",
       "journalArticleCount": 1,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
@@ -9158,56 +10312,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 11,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Hydrogel compartmentalization enables flow cytometric selection of engineered yeast producing complex natural products.",
-      "titleZh": "水凝胶区室化使得流式细胞术能够选择生产复杂天然产物的工程酵母。",
-      "journal": "Lab on a chip",
-      "targetJournal": "全部收录期刊",
-      "issn": "1473-0197",
-      "eissn": "1473-0189",
-      "year": 2026,
-      "date": "2026-10-28",
-      "authors": "Dror MJ, Williamson C, Tang Y, Di Carlo D.",
-      "doi": "10.1039/d6lc00434b",
-      "doiUrl": "https://doi.org/10.1039/d6lc00434b",
-      "pmid": "42949021",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42949021/",
-      "pmcid": "",
-      "abstract": "Saccharomyces cerevisiae is a powerful chassis for biosynthesis of plant-derived natural products, but optimizing multi-enzyme pathways remains bottlenecked by the lack of scalable screens for small molecules with weak to no fluorescence. Here we present a colony-level, fluorescence-activated cell sorting (FACS) workflow that converts weak metabolite fluorescence into a robust sorting signal via hydrogel compartmentalization. Single yeast cells are encapsulated into monodisperse, hollow PEG hydrogel microparticles (\"PicoShells\") that support clonal growth in suspension while permitting nutrient and gas exchange. Using the fluorescent properties of serpentine, a monoterpene indole alkaloid (MIA) natural product, we show while single-cell FACS cannot identify producers, PicoShell-encapsulated and grown yeast colonies generate a colony-amplified fluorescence signal suitable for standard FACS, reflecting total per-colony metabolite output. Time-resolved cytometry reveals delayed fluorescence accumulation consistent with production onset, and LC-MS (liquid chromatography-mass spectrometry) analysis of recovered cultures shows that stringent high-fluorescence gates enrich the producer phenotype from defined mixtures. In a spike-in experiment, we achieve up to ∼10-fold enrichment of producer strains by sorting the top 0.1-0.5% fluorescence fraction, highlighting the advantage of hydrogel encapsulation for metabolite-level screening. This approach enables scalable (>30 000 colonies per hour) enrichment of microbial producer phenotypes using a colony-based fluorescence signal without engineered reporter constructs and should generalize to other pathways where intrinsic or derivatized fluorescence can be measured at the colony level.",
-      "abstractZh": "酿酒酵母是植物源性天然产物生物合成的强大基础，但由于缺乏针对弱荧光甚至无荧光的小分子的可扩展筛选，优化多酶途径仍然面临瓶颈。在这里，我们提出了一种集落水平的荧光激活细胞分选 (FACS) 工作流程，可通过水凝胶区室化将微弱的代谢物荧光转换为强大的分选信号。单个酵母细胞被封装在单分散的中空 PEG 水凝胶微粒（“PicoShells”）中，支持悬浮液中的克隆生长，同时允许营养物和气体交换。利用蛇纹石（一种单萜吲哚生物碱 (MIA) 天然产物）的荧光特性，我们表明，虽然单细胞 FACS 无法识别生产者，但 PicoShell 封装和生长的酵母菌落会产生适合标准 FACS 的菌落放大荧光信号，反映每个菌落总代谢物输出。时间分辨细胞术揭示了与生产开始一致的延迟荧光积累，并且对回收的培养物的 LC-MS（液相色谱-质谱法）分析表明严格的高荧光门使生产者 pH 值富集",
-      "url": "https://doi.org/10.1039/d6lc00434b",
-      "sourceUrl": "https://doi.org/10.1039/d6lc00434b",
-      "citationCount": 0,
-      "relevanceScore": 57,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "酵母",
-        "酿酒酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "酵母",
-        "酿酒酵母",
-        "生物制造"
-      ],
-      "matchedYeast": [
-        "酵母",
-        "酿酒酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 51,
-      "journalScore": 39,
-      "journalQuartile": "Q3",
-      "journalArticleCount": 1,
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9301,9 +10406,9 @@
       ],
       "included": true,
       "articleScore": 55,
-      "journalScore": 45,
+      "journalScore": 44,
       "journalQuartile": "Q1",
-      "journalArticleCount": 8,
+      "journalArticleCount": 7,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9348,9 +10453,9 @@
       "included": true,
       "articleScore": 49,
       "translationError": "Translation returned 429",
-      "journalScore": 42,
+      "journalScore": 43,
       "journalQuartile": "Q2",
-      "journalArticleCount": 2,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9605,7 +10710,7 @@
       "articleScore": 59,
       "journalScore": 44,
       "journalQuartile": "Q1",
-      "journalArticleCount": 2,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9753,7 +10858,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9803,9 +10908,9 @@
       ],
       "included": true,
       "articleScore": 53,
-      "journalScore": 41,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 1,
+      "journalArticleCount": 2,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9898,7 +11003,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -10102,7 +11207,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 11,
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -10300,7 +11405,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -10445,9 +11550,9 @@
       "included": true,
       "articleScore": 57,
       "translationError": "Translation returned 429",
-      "journalScore": 44,
+      "journalScore": 43,
       "journalQuartile": "Q2",
-      "journalArticleCount": 1,
+      "journalArticleCount": 2,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -10635,7 +11740,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -10685,7 +11790,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -10833,7 +11938,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -11233,7 +12338,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -11341,7 +12446,7 @@
       "articleScore": 61,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 2,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -11437,7 +12542,7 @@
       "articleScore": 43,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -11487,7 +12592,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 11,
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -11732,7 +12837,7 @@
       "articleScore": 51,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -11830,7 +12935,7 @@
       "articleScore": 57,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 2,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -11978,7 +13083,7 @@
       "articleScore": 49,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12024,7 +13129,7 @@
       "articleScore": 49,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12076,7 +13181,7 @@
       "articleScore": 54,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12125,7 +13230,7 @@
       "articleScore": 57,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12174,7 +13279,7 @@
       "articleScore": 57,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12226,7 +13331,7 @@
       "articleScore": 52,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12321,7 +13426,7 @@
       "articleScore": 49,
       "journalScore": 46,
       "journalQuartile": "Q1",
-      "journalArticleCount": 9,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12370,7 +13475,7 @@
       "articleScore": 43,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12416,9 +13521,9 @@
       "included": true,
       "articleScore": 44,
       "translationError": "Translation returned 429",
-      "journalScore": 45,
+      "journalScore": 44,
       "journalQuartile": "Q1",
-      "journalArticleCount": 8,
+      "journalArticleCount": 7,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12467,7 +13572,7 @@
       "articleScore": 51,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12557,9 +13662,9 @@
       ],
       "included": true,
       "articleScore": 45,
-      "journalScore": 36,
-      "journalQuartile": "Q4",
-      "journalArticleCount": 2,
+      "journalScore": 39,
+      "journalQuartile": "Q3",
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12752,7 +13857,7 @@
       "articleScore": 43,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12855,10 +13960,10 @@
       "included": true,
       "articleScore": 59,
       "translationError": "Translation returned 429",
-      "journalScore": 43,
-      "journalQuartile": "Q2",
+      "journalScore": 48,
+      "journalQuartile": "Q1",
       "journalArticleCount": 2,
-      "journalMedianCitationsPerYear": 0,
+      "journalMedianCitationsPerYear": 0.5,
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
@@ -12952,7 +14057,7 @@
       "articleScore": 43,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 11,
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -13256,7 +14361,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -13629,7 +14734,7 @@
       "abstractZh": "",
       "url": "https://doi.org/10.1038/s41467-026-78648-w",
       "sourceUrl": "https://doi.org/10.1038/s41467-026-78648-w",
-      "citationCount": 0,
+      "citationCount": 1,
       "relevanceScore": 53,
       "relevanceLevel": "相关",
       "organismKeywords": [
@@ -13649,12 +14754,12 @@
         "异源表达"
       ],
       "included": true,
-      "articleScore": 49,
+      "articleScore": 55,
       "translationError": "Translation returned 429",
-      "journalScore": 43,
-      "journalQuartile": "Q2",
+      "journalScore": 48,
+      "journalQuartile": "Q1",
       "journalArticleCount": 2,
-      "journalMedianCitationsPerYear": 0,
+      "journalMedianCitationsPerYear": 0.5,
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
@@ -13702,7 +14807,7 @@
       "articleScore": 51,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -13757,7 +14862,7 @@
       "articleScore": 55,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -13807,7 +14912,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -13856,7 +14961,7 @@
       "articleScore": 51,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -13905,7 +15010,7 @@
       "articleScore": 51,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -14150,53 +15255,7 @@
       "articleScore": 57,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Assessing microbial resistance to Artocarpus heterophyllus leaf-mediated AgNO3 colloidal aggregates using adaptive laboratory evolution.",
-      "titleZh": "使用适应性实验室进化评估微生物对木菠萝叶介导的 AgNO3 胶体聚集体的抗性。",
-      "journal": "Letters in applied microbiology",
-      "targetJournal": "全部收录期刊",
-      "issn": "0266-8254",
-      "eissn": "1472-765X",
-      "year": 2026,
-      "date": "2026-10-08",
-      "authors": "Fitriyanti M, Geraldi A, Rakhmawati A, Rosalinda K, Fadhilatunnisa N, Hidayat NA, Amadea AE.",
-      "doi": "10.1093/lambio/ovag086",
-      "doiUrl": "https://doi.org/10.1093/lambio/ovag086",
-      "pmid": "42847924",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42847924/",
-      "pmcid": "",
-      "abstract": "Antimicrobial resistance poses a major global health challenge, highlighting the need for alternative antimicrobial strategies. In this study, silver-containing colloidal aggregates were synthesized using an extract from Artocarpus heterophyllus leaves and evaluated for their antimicrobial activity and effects on microbial survival under adaptive conditions. Silver-containing colloidal aggregates were characterized for size, structure, and stability, followed by antimicrobial assessment using Minimum Inhibitory Concentration (MIC) and Minimum Bactericidal/Fungicidal Concentration (MBC/MFC) assays. The synthesized silver-containing colloidal aggregates exhibited an average size of 444.00 ± 32.84 nm, a polydispersity index of 0.81 ± 0.16, and a zeta potential of -24.28 ± 10.66 mV. Functional group analysis indicated that phytochemicals mediated the reduction of Ag⁺ ions. Antimicrobial activity was observed against Escherichia coli, Staphylococcus aureus, and Candida albicans, with MIC values of 80, 640, and 320 mg l-1, respectively, and MBC/MFC values of 1280 mg l-1 (E. coli and C. albicans) and 5120 mg l-1 (S. aureus). Adaptive laboratory evolution (ALE) experiments under gradually increasing silver-containing colloidal particle concentrations showed a progressive decline in microbial growth, with no detectable survival at higher exposure levels. These findings suggest that silver-containing colloidal aggregates exhibit antimicrobial activity and may limit short-term microbial adaptation under the tested conditions.",
-      "abstractZh": "抗菌素耐药性构成了全球健康的重大挑战，凸显了替代抗菌策略的必要性。在这项研究中，使用木香叶提取物合成了含银胶体聚集体，并评估了其抗菌活性以及在适应条件下对微生物生存的影响。对含银胶体聚集体的尺寸、结构和稳定性进行了表征，然后使用最低抑菌浓度 (MIC) 和最低杀菌/真菌浓度 (MBC/MFC) 测定进行抗菌评估。合成的含银胶体聚集体的平均尺寸为444.00±32.84 nm，多分散指数为0.81±0.16，zeta电位为-24.28±10.66 mV。官能团分析表明植物化学物质介导Ag⁺离子的还原。对大肠杆菌、金黄色葡萄球菌和白色念珠菌具有抗菌活性，MIC 值分别为 80、640 和 320 mg l-1，MBC/MFC 值为 1280 mg l-1（大肠杆菌和白色念珠菌）和 5120 mg l-1（金黄色葡萄球菌）。自适应实验室进化（ALE）实验正在逐步进行",
-      "url": "https://doi.org/10.1093/lambio/ovag086",
-      "sourceUrl": "https://doi.org/10.1093/lambio/ovag086",
-      "citationCount": 0,
-      "relevanceScore": 53,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "念珠菌"
-      ],
-      "technologyKeywords": [
-        "定向进化"
-      ],
-      "mainKeywords": [
-        "定向进化",
-        "念珠菌"
-      ],
-      "matchedYeast": [
-        "念珠菌"
-      ],
-      "matchedSynbio": [
-        "定向进化"
-      ],
-      "included": true,
-      "articleScore": 49,
-      "journalScore": 40,
-      "journalQuartile": "Q3",
-      "journalArticleCount": 2,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -14386,7 +15445,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -15067,7 +16126,7 @@
       "articleScore": 51,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 11,
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -15111,9 +16170,9 @@
       ],
       "included": true,
       "articleScore": 49,
-      "journalScore": 40,
-      "journalQuartile": "Q3",
-      "journalArticleCount": 2,
+      "journalScore": 37,
+      "journalQuartile": "Q4",
+      "journalArticleCount": 1,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -15314,7 +16373,7 @@
       "targetJournal": "全部收录期刊",
       "issn": "1046-5928",
       "eissn": "1096-0279",
-      "year": 2026,
+      "year": 2027,
       "date": "2026-10-05",
       "authors": "Ferreira Gomes R, Inês de Souza Ladeira Ázar R, Zandonade Ventorim R, Piccolo Maitan Alfenas G, Monteze Guimarães V.",
       "doi": "10.1016/j.pep.2026.107019",
@@ -15405,7 +16464,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 4,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -15510,7 +16569,7 @@
       "articleScore": 51,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 10,
+      "journalArticleCount": 11,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -15764,7 +16823,7 @@
       "articleScore": 54,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 10,
+      "journalArticleCount": 11,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -15861,9 +16920,9 @@
       ],
       "included": true,
       "articleScore": 47,
-      "journalScore": 36,
-      "journalQuartile": "Q4",
-      "journalArticleCount": 2,
+      "journalScore": 39,
+      "journalQuartile": "Q3",
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -16007,7 +17066,7 @@
       "articleScore": 51,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 10,
+      "journalArticleCount": 11,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -16447,6 +17506,56 @@
       "journalScore": 47,
       "journalQuartile": "Q1",
       "journalArticleCount": 21,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Cryo-electron microscopy inference of metabolons.",
+      "titleZh": "",
+      "journal": "Methods in enzymology",
+      "targetJournal": "全部收录期刊",
+      "issn": "0076-6879",
+      "eissn": "1557-7988",
+      "year": 2026,
+      "date": "2026-10-01",
+      "authors": "Kyrilis FL, Skalidis I, Fandrich U, Hamdi F, Kastritis PL.",
+      "doi": "10.1016/bs.mie.2026.09.026",
+      "doiUrl": "https://doi.org/10.1016/bs.mie.2026.09.026",
+      "pmid": "43119556",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43119556/",
+      "pmcid": "",
+      "abstract": "Metabolons are assemblies of macromolecules in which enzymes and associated (sub)cellular structures organize metabolic reactions. They are often transient and dependent on cellular conditions, making their structural characterization particularly challenging. This chapter describes a cryo-EM-based approach that can address this challenge, involving structure-function studies of native cell extracts from the thermophilic fungus Chaetomium thermophilum and the yeast Saccharomyces cerevisiae. Briefly, cells are lysed and fractionated to biochemically enrich complexes according to their physicochemical properties (e.g., hydrodynamic radius). Fractions are then analyzed to gain insights into protein composition, function, and co-elution behavior, while negative-stain EM and cryo-EM are utilized to detect embedded structural features. Subsequent image analysis and computational modelling of reconstructed cryo-EM maps derive atomic representations of the cell fraction content, informing on endogenous biomolecular interactions. The presented protocol has been applied to discover structural principles of various protein communities, e.g., in fatty acid and inositol biosynthesis and in pyruvate and oxoglutarate oxidation. Therefore, cryo-EM-based inference of cell extracts can aid in the discovery and structural analysis of metabolons while, at least partially, preserving their endogenous organization.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/bs.mie.2026.09.026",
+      "sourceUrl": "https://doi.org/10.1016/bs.mie.2026.09.026",
+      "citationCount": 0,
+      "relevanceScore": 42,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酿酒酵母",
+        "酵母",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 43,
+      "translationError": "Translation returned 429",
+      "journalScore": 32,
+      "journalQuartile": "Q4",
+      "journalArticleCount": 1,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -18129,7 +19238,7 @@
       "articleScore": 49,
       "journalScore": 46,
       "journalQuartile": "Q1",
-      "journalArticleCount": 9,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -18475,7 +19584,7 @@
       "articleScore": 49,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -18622,7 +19731,7 @@
       "articleScore": 59,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 4,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -18673,7 +19782,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 11,
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -18922,7 +20031,7 @@
       "articleScore": 54,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -19119,7 +20228,7 @@
       "articleScore": 49,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -19520,7 +20629,7 @@
       "articleScore": 56,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 10,
+      "journalArticleCount": 11,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -19621,7 +20730,7 @@
       "articleScore": 54,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -20066,7 +21175,7 @@
       "articleScore": 55,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -20161,7 +21270,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -20213,7 +21322,7 @@
       "articleScore": 52,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -20276,7 +21385,7 @@
       "targetJournal": "全部收录期刊",
       "issn": "1046-5928",
       "eissn": "1096-0279",
-      "year": 2026,
+      "year": 2027,
       "date": "2026-09-21",
       "authors": "Hu L, Cai J.",
       "doi": "10.1016/j.pep.2026.107006",
@@ -20745,9 +21854,9 @@
       ],
       "included": true,
       "articleScore": 49,
-      "journalScore": 41,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -21382,9 +22491,9 @@
       ],
       "included": true,
       "articleScore": 55,
-      "journalScore": 43,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 5,
+      "journalArticleCount": 4,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -21433,7 +22542,7 @@
       "articleScore": 43,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -21632,7 +22741,7 @@
       "articleScore": 59,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -21730,7 +22839,7 @@
       "articleScore": 56,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -21829,9 +22938,9 @@
       ],
       "included": true,
       "articleScore": 48,
-      "journalScore": 41,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -21981,7 +23090,7 @@
       "articleScore": 51,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 11,
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -22125,7 +23234,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -22218,9 +23327,9 @@
       ],
       "included": true,
       "articleScore": 51,
-      "journalScore": 45,
+      "journalScore": 44,
       "journalQuartile": "Q1",
-      "journalArticleCount": 8,
+      "journalArticleCount": 7,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -22658,7 +23767,7 @@
       "articleScore": 57,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -22809,9 +23918,9 @@
       ],
       "included": true,
       "articleScore": 53,
-      "journalScore": 41,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -23016,7 +24125,7 @@
       "articleScore": 50,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 11,
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -23570,7 +24679,7 @@
       "articleScore": 51,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 10,
+      "journalArticleCount": 11,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -23858,7 +24967,7 @@
       "articleScore": 56,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 4,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -23904,7 +25013,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -23956,7 +25065,7 @@
       "articleScore": 59,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -24057,7 +25166,7 @@
       "articleScore": 59,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -24101,9 +25210,9 @@
       ],
       "included": true,
       "articleScore": 45,
-      "journalScore": 41,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -24489,7 +25598,7 @@
       "articleScore": 49,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -24628,9 +25737,9 @@
       ],
       "included": true,
       "articleScore": 49,
-      "journalScore": 43,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 5,
+      "journalArticleCount": 4,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -24740,7 +25849,7 @@
       "targetJournal": "全部收录期刊",
       "issn": "1096-4959",
       "eissn": "1879-1107",
-      "year": 2026,
+      "year": 2027,
       "date": "2026-09-06",
       "authors": "Bainour K, Pérez-Ara J, Navarro JC, Monroig Ó.",
       "doi": "10.1016/j.cbpb.2026.111284",
@@ -24821,7 +25930,7 @@
       "articleScore": 55,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 20,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -24911,9 +26020,9 @@
       ],
       "included": true,
       "articleScore": 45,
-      "journalScore": 41,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -24962,7 +26071,7 @@
       "articleScore": 57,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 10,
+      "journalArticleCount": 11,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -25113,7 +26222,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 46,
       "journalQuartile": "Q1",
-      "journalArticleCount": 9,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -25215,9 +26324,9 @@
       ],
       "included": true,
       "articleScore": 51,
-      "journalScore": 45,
+      "journalScore": 44,
       "journalQuartile": "Q1",
-      "journalArticleCount": 8,
+      "journalArticleCount": 7,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -25515,7 +26624,7 @@
       "articleScore": 52,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 11,
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -25609,9 +26718,9 @@
       ],
       "included": true,
       "articleScore": 49,
-      "journalScore": 43,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 5,
+      "journalArticleCount": 4,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -25805,7 +26914,7 @@
       "articleScore": 49,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 10,
+      "journalArticleCount": 11,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -26815,7 +27924,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 2,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -26930,7 +28039,7 @@
       "abstractZh": "Crinipellins 是一个独特的 5/5/5/5 四环二萜类化合物家族，此前仅报道过来自 Crinipellis 属的蘑菇。尽管进行了广泛的合成研究，但负责克尼佩林形成的生物合成机制仍然难以捉摸。在这里，我们从蘑菇Marasmius fiardii PR-910中鉴定出了crinipellin生物合成基因簇（mfd），Marasmius fiardii PR-910是Marasmiaceae科的一员，Crinipellis也属于该科，尽管M. fiardii PR-910本身尚未被报道能够产生crinipellins。通过结合由 AlphaFold3 生成的结构模型引导的定点诱变、稳定同位素标记研究、密度泛函理论 (DFT) 计算和从头算分子动力学 (AIMD) 模拟，阐明了构建融合四奎烷支架 1 和 2 的二萜合酶 MfdB 的环化机制。 MfdB 的诱变揭示了产生结构多样化二萜的神秘环化途径，包括前所未有的桥接和重排二萜骨架 (4-6)，其形成得到了计算分析的支持，并进一步揭示了一种不寻常的富含精氨酸的二磷",
       "url": "https://doi.org/10.1021/jacs.6c10016",
       "sourceUrl": "https://doi.org/10.1021/jacs.6c10016",
-      "citationCount": 0,
+      "citationCount": 1,
       "relevanceScore": 60,
       "relevanceLevel": "较高相关",
       "organismKeywords": [
@@ -26956,11 +28065,11 @@
         "异源表达"
       ],
       "included": true,
-      "articleScore": 53,
-      "journalScore": 41,
-      "journalQuartile": "Q2",
+      "articleScore": 59,
+      "journalScore": 50,
+      "journalQuartile": "Q1",
       "journalArticleCount": 1,
-      "journalMedianCitationsPerYear": 0,
+      "journalMedianCitationsPerYear": 1,
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
@@ -28686,7 +29795,7 @@
       "articleScore": 57,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -28781,7 +29890,7 @@
       "articleScore": 55,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -29852,7 +30961,7 @@
       "articleScore": 49,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 11,
+      "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -29951,7 +31060,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 46,
       "journalQuartile": "Q1",
-      "journalArticleCount": 9,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -30183,7 +31292,7 @@
       "articleScore": 55,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -30376,7 +31485,7 @@
       "articleScore": 55,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 2,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -30425,7 +31534,7 @@
       "articleScore": 57,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -30630,7 +31739,7 @@
       "articleScore": 57,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -30783,7 +31892,7 @@
       "articleScore": 43,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -30888,7 +31997,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 46,
       "journalQuartile": "Q1",
-      "journalArticleCount": 9,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -31228,7 +32337,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -31274,7 +32383,7 @@
       "articleScore": 49,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 4,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -31335,7 +32444,7 @@
       "articleScore": 63,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -31667,7 +32776,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 4,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -31723,7 +32832,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 46,
       "journalQuartile": "Q1",
-      "journalArticleCount": 9,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -31778,7 +32887,7 @@
       "articleScore": 65,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -31824,7 +32933,7 @@
       "articleScore": 49,
       "journalScore": 46,
       "journalQuartile": "Q1",
-      "journalArticleCount": 9,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -32023,7 +33132,7 @@
       "articleScore": 51,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -32474,9 +33583,9 @@
       ],
       "included": true,
       "articleScore": 57,
-      "journalScore": 42,
+      "journalScore": 43,
       "journalQuartile": "Q2",
-      "journalArticleCount": 2,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -33075,9 +34184,9 @@
       ],
       "included": true,
       "articleScore": 45,
-      "journalScore": 41,
+      "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 7,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -33178,7 +34287,7 @@
       "articleScore": 59,
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 33,
+      "journalArticleCount": 32,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -33571,7 +34680,7 @@
       "articleScore": 43,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -33633,7 +34742,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 47,
       "journalQuartile": "Q1",
-      "journalArticleCount": 4,
+      "journalArticleCount": 3,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -33737,7 +34846,7 @@
       "articleScore": 54,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 16,
+      "journalArticleCount": 17,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -33880,58 +34989,6 @@
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
-      "title": "Alcohol oxidase-free methanol assimilation boosts carbon efficiency and product yield in industrial yeasts.",
-      "titleZh": "无醇氧化酶的甲醇同化提高了工业酵母的碳效率和产品产量。",
-      "journal": "New biotechnology",
-      "targetJournal": "全部收录期刊",
-      "issn": "1871-6784",
-      "eissn": "1876-4347",
-      "year": 2026,
-      "date": "2026-08-18",
-      "authors": "Moritz C, Enzinger V, Kowarz V, Severinsen MM, Lutz L, Baumschabl M, Ahlheit D, Coltman BL, Hodes L, Daran JM, Ata Ö, Mattanovich D.",
-      "doi": "10.1016/j.nbt.2026.08.006",
-      "doiUrl": "https://doi.org/10.1016/j.nbt.2026.08.006",
-      "pmid": "42612904",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42612904/",
-      "pmcid": "",
-      "abstract": "Methanol is an attractive single-carbon feedstock for scalable bioprocesses that avoids the consumption of agricultural products. Native yeast methylotrophy relies on alcohol oxidase (Aox), which dissipates reducing power and limits carbon conversion efficiency. Here, we replace Aox with the native, NAD+-dependent alcohol dehydrogenase 2 and eliminate the methanol dissimilatory branch by deleting formaldehyde dehydrogenase (Fld) in the yeasts Komagataella phaffii and Ogataea parapolymorpha. Engineered strains of both species sustain methylotrophic growth despite each modification being individually growth-defective. FLD deletion eliminates competition for cytosolically produced formaldehyde and enforces flux coupling between methanol utilization and NADH formation. Adaptive laboratory evolution over 30-50 generations yielded growth rates comparable to industrial yeast strains. In methanol-limited chemostats, evolved Adh-Δfld strains reduced specific CO₂ production 2-fold while increasing biomass yield 1.4-fold. The biomass-per-methanol yields of 0.48 g g-1 for K. phaffii and 0.43 g g-1 for O. parapolymorpha are the highest reported for each species. The Adh-based metabolic framework also enabled gram-per-liter itaconic acid production with higher product yield and lower CO₂ evolution than Aox-based strains, underscoring its utility for growth-coupled bioproduction. Adh-coupled methanol oxidation represents a generalizable strategy to increase carbon efficiency in other C1 utilization pathways and yeast species, providing a foundation for more sustainable biomanufacturing processes with yeasts.",
-      "abstractZh": "甲醇是一种有吸引力的单碳原料，可用于可避免农产品消耗的可扩展生物过程。天然酵母甲基营养依赖于醇氧化酶（Aox），它会消耗还原力并限制碳转化效率。在这里，我们用天然的 NAD+ 依赖性乙醇脱氢酶 2 替换 Aox，并通过删除酵母 Komagataella phaffii 和 Ogataea parapolymorpha 中的甲醛脱氢酶 (Fld) 来消除甲醇异化分支。尽管每种修饰都存在单独的生长缺陷，但这两个物种的工程菌株都能维持甲基营养生长。 FLD 缺失消除了细胞质产生的甲醛的竞争，并加强了甲醇利用和 NADH 形成之间的通量耦合。经过 30-50 代的适应性实验室进化产生了与工业酵母菌株相当的生长速度。在甲醇限制的恒化器中，进化的 Adh-Δfld 菌株将特定 CO2 产量降低了 2 倍，同时将生物量产量提高了 1.4 倍。 K. phaffii 的生物量/甲醇产量为 0.48gg-1，O. parapolymorpha 的生物量为 0.43gg-1，是每个物种报道的最高值。基于Adh的代谢框架al",
-      "url": "https://doi.org/10.1016/j.nbt.2026.08.006",
-      "sourceUrl": "https://doi.org/10.1016/j.nbt.2026.08.006",
-      "citationCount": 0,
-      "relevanceScore": 60,
-      "relevanceLevel": "较高相关",
-      "organismKeywords": [
-        "酵母",
-        "毕赤酵母"
-      ],
-      "technologyKeywords": [
-        "定向进化",
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "酵母",
-        "毕赤酵母",
-        "定向进化",
-        "生物制造"
-      ],
-      "matchedYeast": [
-        "酵母",
-        "毕赤酵母"
-      ],
-      "matchedSynbio": [
-        "定向进化",
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 53,
-      "journalScore": 40,
-      "journalQuartile": "Q3",
-      "journalArticleCount": 2,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
       "title": "Microbial production of geranyllinalool at near 10 g per liter.",
       "titleZh": "",
       "journal": "Microbial cell factories",
@@ -33980,7 +35037,7 @@
       "translationError": "Translation returned 429",
       "journalScore": 46,
       "journalQuartile": "Q1",
-      "journalArticleCount": 9,
+      "journalArticleCount": 8,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -34029,493 +35086,13 @@
       "journalArticleCount": 12,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "ZmMYC7 negatively regulates salt tolerance in maize through ZmMAPK3-mediated phosphorylation-dependent proteasomal degradation.",
-      "titleZh": "ZmMYC7 通过 ZmMAPK3 介导的磷酸化依赖性蛋白酶体降解负向调节玉米的耐盐性。",
-      "journal": "Gene",
-      "targetJournal": "全部收录期刊",
-      "issn": "0378-1119",
-      "eissn": "1879-0038",
-      "year": 2026,
-      "date": "2026-08-18",
-      "authors": "Wang T, Wei Y, Zhang H, Wei X, Liu A, Zhuang C, Zhang T, Zhou H, Wang J, Sun Y.",
-      "doi": "10.1016/j.gene.2026.150362",
-      "doiUrl": "https://doi.org/10.1016/j.gene.2026.150362",
-      "pmid": "42612888",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42612888/",
-      "pmcid": "",
-      "abstract": "Salt stress severely limits maize growth and productivity, yet the molecular mechanisms controlling transcription factor stability during salt stress remain poorly understood. Here, we identified ZmMYC7 as a negative regulator of maize salt tolerance and uncovered its post-translational regulation by ZmMAPK3. ZmMYC7 was rapidly induced by salt stress and localized to the nucleus. CRISPR/Cas9-mediated knockout of ZmMYC7 significantly enhanced salt tolerance, accompanied by reduced membrane damage, lower Na+ accumulation, higher K+ retention, and improved Na+/K+ homeostasis under saline conditions. Mechanistically, yeast two-hybrid, bimolecular fluorescence complementation, pull-down, and co-immunoprecipitation assays demonstrated that ZmMAPK3 physically interacts with ZmMYC7 both in vitro and in vivo. In vitro kinase assays further showed that ZmMAPK3 directly phosphorylates ZmMYC7 at Thr367, while phos-tag analysis revealed that salt stress markedly enhances ZmMYC7 phosphorylation in planta. Cell-free degradation assays demonstrated that phosphorylation at Thr367 accelerates the 26S proteasome-dependent degradation of ZmMYC7, thereby reducing its protein abundance. Together, our findings establish a novel ZmMAPK3-ZmMYC7 regulatory module in which salt-induced phosphorylation promotes proteasomal turnover of ZmMYC7, relieving its negative effect on salt tolerance.",
-      "abstractZh": "盐胁迫严重限制了玉米的生长和生产力，但盐胁迫期间控制转录因子稳定性的分子机制仍知之甚少。在这里，我们确定 ZmMYC7 是玉米耐盐性的负调节因子，并揭示了 ZmMAPK3 对其的翻译后调节。 ZmMYC7 被盐胁迫快速诱导并定位于细胞核。 CRISPR/Cas9 介导的 ZmMYC7 敲除显着增强了耐盐性，同时减少了膜损伤，降低了 Na+ 积累，提高了 K+ 保留，并改善了盐水条件下的 Na+/K+ 稳态。从机制上讲，酵母双杂交、双分子荧光互补、下拉和免疫共沉淀测定表明，ZmMAPK3 在体外和体内均与 ZmMYC7 发生物理相互作用。体外激酶测定进一步表明，ZmMAPK3 直接磷酸化 ZmMYC7 Thr367，而 phos-tag 分析表明，盐胁迫显着增强植物中 ZmMYC7 的磷酸化。无细胞降解测定表明，Thr367 的磷酸化加速了 ZmMYC7 的 26S 蛋白酶体依赖性降解，从而降低了其蛋白质丰度。在一起，我们的菲",
-      "url": "https://doi.org/10.1016/j.gene.2026.150362",
-      "sourceUrl": "https://doi.org/10.1016/j.gene.2026.150362",
-      "citationCount": 0,
-      "relevanceScore": 46,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "酵母"
-      ],
-      "technologyKeywords": [
-        "CRISPR"
-      ],
-      "mainKeywords": [
-        "酵母",
-        "CRISPR"
-      ],
-      "matchedYeast": [
-        "酵母"
-      ],
-      "matchedSynbio": [
-        "CRISPR"
-      ],
-      "included": true,
-      "articleScore": 45,
-      "journalScore": 40,
-      "journalQuartile": "Q3",
-      "journalArticleCount": 2,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Creating a glycolysis-minimized central metabolism for efficient biosynthesis and cell growth in yeast.",
-      "titleZh": "创建糖酵解最小化的中央代谢，以实现酵母中有效的生物合成和细胞生长。",
-      "journal": "Trends in biotechnology",
-      "targetJournal": "全部收录期刊",
-      "issn": "0167-7799",
-      "eissn": "1879-3096",
-      "year": 2026,
-      "date": "2026-08-17",
-      "authors": "Ni X, Wang H, Zhang M, Gao N, Gao J, Yang F, Zhou YJ.",
-      "doi": "10.1016/j.tibtech.2026.07.020",
-      "doiUrl": "https://doi.org/10.1016/j.tibtech.2026.07.020",
-      "pmid": "42608277",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42608277/",
-      "pmcid": "",
-      "abstract": "Long-term natural evolution has selected glycolysis as the major metabolic mode to generate energy and cellular building blocks for rapid cell growth in eukaryotes such as yeast; however, glycolysis lacks a sufficient NADPH supply to drive the biosynthesis of reduced chemicals. Industrially feasible cell factories often require the most energy-economical pathway for the high-level production of target products. In this study, we successfully established a pentose phosphate pathway-dominant, glycolysis-minimized central metabolic mode in yeast, which significantly improved the cellular energy status compared with glycolysis and provided a balanced supply of ATP and NADPH. More importantly, we discovered a global carbon metabolism regulator, which drives metabolic flux toward glycolysis for energy generation, and whose disruption relieved the tight regulation of metabolic flux distribution and significantly enhanced the cellular energy status, which in turn improved the production of the energy-intensive molecules free fatty acids (FFAs) by 63%. The final engineered strain produced FFAs at a titer of 41.7 g/l, the highest titer reported for yeast fermentation. Our work provides valuable insights into the metabolic regulatory mechanisms of microorganisms.",
-      "abstractZh": "长期的自然进化选择了糖酵解作为主要的代谢模式，以产生能量和细胞构建模块，以促进酵母等真核生物的细胞快速生长；然而，糖酵解缺乏足够的 NADPH 供应来驱动还原化学物质的生物合成。工业上可行的细胞工厂通常需要最经济的能源途径来高水平生产目标产品。在本研究中，我们成功地在酵母中建立了以戊糖磷酸途径为主、糖酵解最小化的中枢代谢模式，与糖酵解相比，该模式显着改善了细胞能量状态，并提供了 ATP 和 NADPH 的均衡供应。更重要的是，我们发现了一种全局碳代谢调节剂，它驱动代谢流向糖酵解产生能量，其破坏缓解了代谢流分布的严格调节，显着增强了细胞能量状态，从而将能量密集型分子游离脂肪酸（FFA）的产量提高了63%。最终的工程菌株产生的 FFA 滴度为 41.7 g/l，这是酵母发酵报道的最高滴度。我们的工作提供价值",
-      "url": "https://doi.org/10.1016/j.tibtech.2026.07.020",
-      "sourceUrl": "https://doi.org/10.1016/j.tibtech.2026.07.020",
-      "citationCount": 0,
-      "relevanceScore": 63,
-      "relevanceLevel": "较高相关",
-      "organismKeywords": [
-        "酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "酵母",
-        "生物制造"
-      ],
-      "matchedYeast": [
-        "酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 55,
-      "journalScore": 45,
-      "journalQuartile": "Q1",
-      "journalArticleCount": 4,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Engineering a modular yeast platform integrating xylose metabolism and plant polyphenol biosynthesis.",
-      "titleZh": "",
-      "journal": "Journal of biological engineering",
-      "targetJournal": "全部收录期刊",
-      "issn": "1754-1611",
-      "eissn": "1754-1611",
-      "year": 2026,
-      "date": "2026-08-17",
-      "authors": "Tran PHN, Jung JH, Le GH, Yu J, Hwang S, Ahn JH, Gong G, Um Y, Ko JK, Jung JH, Lee SM.",
-      "doi": "10.1186/s13036-026-00754-6",
-      "doiUrl": "https://doi.org/10.1186/s13036-026-00754-6",
-      "pmid": "43015870",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43015870/",
-      "pmcid": "PMC13756925",
-      "abstract": "BackgroundPolyphenols are plant-derived secondary metabolites with significant pharmaceutical potential, including flavonoids and stilbenoids. Microbial production of these compounds offers a sustainable alternative to plant extraction and chemical synthesis. However, most studies rely on glucose as a sole carbon source, limiting the use of lignocellulosic biomass, a sustainable and economical resource for biomanufacturing. Here, we present an engineering approach to develop a xylose-utilizing Saccharomyces cerevisiae platform that integrates carbon assimilation with plant polyphenol biosynthesis.ResultsWe designed and optimized a naringenin biosynthetic module through heterologous gene screening, expression balancing, and culture optimization, achieving a 42-fold improvement (54.7 mg/L in XN03 vs. 1.3 mg/L in PSNR06) in production. This optimized module was subsequently extended to construct downstream pathways for resveratrol and apigenin biosynthesis, enabling the production of multiple polyphenols from xylose. Furthermore, we identified and implemented a previously uncharacterized flavone synthase from Artemisia argyi (AaFNS), which enabled highly efficient conversion of naringenin to apigenin with a molar conversion rate of 81%, exceeding those of previously reported enzymes in S. cerevisiae.ConclusionsCollectively, this work establishes a modular yeast platform that couples xylose metabolism with plant secondary metabolite biosynthesis, demonstrating the feasibility of producing diverse polyphenols from lignocellulose-derived substrates. This integrated engineering strategy provides a foundation for sustainable and scalable biomanufacturing of high-value medicinal compounds.",
-      "abstractZh": "",
-      "url": "https://doi.org/10.1186/s13036-026-00754-6",
-      "sourceUrl": "https://doi.org/10.1186/s13036-026-00754-6",
-      "citationCount": 0,
-      "relevanceScore": 67,
-      "relevanceLevel": "较高相关",
-      "organismKeywords": [
-        "酵母",
-        "酿酒酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "酵母",
-        "生物制造",
-        "酿酒酵母"
-      ],
-      "matchedYeast": [
-        "酵母",
-        "酿酒酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 57,
-      "translationError": "Translation returned 429",
-      "journalScore": 47,
-      "journalQuartile": "Q1",
-      "journalArticleCount": 4,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Integrated Physiological and Transcriptomic Analyses of &lt;i&gt;Saccharomyces cerevisiae&lt;/i&gt; Under Syringaldehyde Stress.",
-      "titleZh": "丁香醛胁迫下酿酒酵母的综合生理学和转录组学分析。",
-      "journal": "Biology",
-      "targetJournal": "全部收录期刊",
-      "issn": "2079-7737",
-      "eissn": "2079-7737",
-      "year": 2026,
-      "date": "2026-08-17",
-      "authors": "Long X, Li X, Zhao X, Du Y, Niu F, Yi Y.",
-      "doi": "10.3390/biology15161410",
-      "doiUrl": "https://doi.org/10.3390/biology15161410",
-      "pmid": "42651715",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42651715/",
-      "pmcid": "PMC13509397",
-      "abstract": "Syringaldehyde is a major lignin-derived inhibitor in lignocellulosic hydrolysates that affects growth, metabolism, and ethanol fermentation in Saccharomyces cerevisiae; however, the mechanisms underlying its toxicity and cellular adaptation remain poorly understood. In this study, fermentation analysis, physiological characterization, and transcriptomic profiling were integrated to investigate the response of S. cerevisiae to syringaldehyde stress. Syringaldehyde inhibited yeast growth and ethanol fermentation in a concentration-dependent manner. At 1.4 g/L, it caused only a minor decrease in final optical density at 560 nm (OD560) (2.35%) but markedly decreased ethanol production and total sugar fermentation efficiency (18.65% and 17.64%, respectively), accompanied by delayed early-stage sugar utilization. Physiological analyses demonstrated that syringaldehyde induced cell-envelope alterations and induced membrane lipid peroxidation, whereas intracellular glycerol accumulation occurred only after prolonged exposure, indicating a delayed adaptive response. Transcriptome analysis identified 496 differentially expressed genes, with repression of ribosome biogenesis and cofactor biosynthesis and activation of the pentose phosphate pathway and aromatic aldehyde detoxification. Notably, ADH7, GND2, and TKL2 were strongly induced, suggesting enhanced NADPH-dependent detoxification. Collectively, these findings demonstrate that syringaldehyde induces coordinated physiological stress responses and metabolic reprogramming, including alterations in cell-envelope integrity, oxidative imbalance, and changes in fermentation-associated pathways, providing mechanistic insights into yeast adaptation to lignin-derived aromatic aldehyde stress and identifying potential targets for engineering more robust industrial yeast strains.",
-      "abstractZh": "丁香醛是木质纤维素水解产物中主要的木质素衍生抑制剂，影响酿酒酵母的生长、代谢和乙醇发酵；然而，其毒性和细胞适应的机制仍知之甚少。在这项研究中，结合发酵分析、生理特征和转录组分析来研究酿酒酵母对丁香醛胁迫的反应。丁香醛以浓度依赖性方式抑制酵母生长和乙醇发酵。当浓度为 1.4 g/L 时，它仅导致 560 nm 处的最终光密度 (OD560) (2.35%) 略有下降，但显着降低了乙醇产量和总糖发酵效率（分别为 18.65% 和 17.64%），并伴随着早期糖利用的延迟。生理分析表明，丁香醛诱导细胞包膜改变并诱导膜脂过氧化，而细胞内甘油积累仅在长时间暴露后发生，表明适应性反应延迟。转录组分析鉴定出 496 个差异表达基因，其中核糖体生物发生和辅因子生物受到抑制",
-      "url": "https://doi.org/10.3390/biology15161410",
-      "sourceUrl": "https://doi.org/10.3390/biology15161410",
-      "citationCount": 0,
-      "relevanceScore": 57,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "酿酒酵母",
-        "酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "酿酒酵母",
-        "酵母",
-        "生物制造"
-      ],
-      "matchedYeast": [
-        "酿酒酵母",
-        "酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 51,
-      "journalScore": 43,
-      "journalQuartile": "Q2",
-      "journalArticleCount": 5,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Kombucha Bacterial Cellulose Obtained from Tea Fermentation for Biomedical Applications.",
-      "titleZh": "从茶叶发酵中获得的康普茶细菌纤维素用于生物医学应用。",
-      "journal": "ACS applied engineering materials",
-      "targetJournal": "全部收录期刊",
-      "issn": "2771-9545",
-      "eissn": "2771-9545",
-      "year": 2026,
-      "date": "2026-08-17",
-      "authors": "Bartolewska M, Kosik-Kozioł A, Krysiak ZJ, Nakielski P, Liguori A, Louise He L, Voyer A, Focarete ML, Schiffman JD, Pierini F.",
-      "doi": "10.1021/acsaenm.6c00708",
-      "doiUrl": "https://doi.org/10.1021/acsaenm.6c00708",
-      "pmid": "42877647",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42877647/",
-      "pmcid": "PMC13663051",
-      "abstract": "The symbiotic culture of bacteria and yeast (SCOBY) driving kombucha tea fermentation produces a cellulose pellicle with remarkable promise for biomedical applications. Unlike well-studied bacterial cellulose (BC), which is produced by single-strain cultures, the underexplored kombucha-derived bacterial cellulose (KBC) can be produced from agro-industrial waste streams and at low capital cost. This review provides an overview of the great potential of KBC for biomedical applications. First, discussions on the cooperative interactions between bacterial and yeast species within the SCOBY consortium that drive the self-assembled production of cellulose at an air-liquid interface are provided. This is followed by an examination of the influence of carbon source, fermentation conditions, and post-processing on KBC yield, crystallinity, porosity, mechanical properties, and water retention. Physical and chemical modification strategies used to tune KBC behavior are then summarized, including silver (Ag) and gold (Au) functionalization, diisocyanate crosslinking, and incorporation as a nanofiller in biodegradable polymer composites. The applications section focuses on wound dressings and antimicrobial platforms, followed by tissue engineering scaffolds suitable for 3D printing and KBC's role as a drug delivery vehicle. The main barriers to clinical translation are discussed, including limitations in reproducibility linked to undefined SCOBY composition, limited long-term in vivo studies, and the absence of a clear regulatory pathway for functionalized KBC and composites.",
-      "abstractZh": "驱动康普茶发酵的细菌和酵母共生培养物 (SCOBY) 产生的纤维素薄膜在生物医学应用方面具有非凡的前景。与经过充分研究的通过单菌株培养物生产的细菌纤维素 (BC) 不同，尚未充分开发的康普茶衍生细菌纤维素 (KBC) 可以从农工业废物流中生产，且资本成本较低。这篇综述概述了 KBC 在生物医学应用方面的巨大潜力。首先，讨论了 SCOBY 联盟内细菌和酵母物种之间的合作相互作用，这些相互作用推动了气液界面处纤维素的自组装生产。随后检查碳源、发酵条件和后处理对 KBC 产量、结晶度、孔隙率、机械性能和保水性的影响。然后总结了用于调节 KBC 行为的物理和化学改性策略，包括银 (Ag) 和金 (Au) 功能化、二异氰酸酯交联以及作为纳米填料掺入可生物降解聚合物复合材料中。应用部分重点关注伤口敷料和",
-      "url": "https://doi.org/10.1021/acsaenm.6c00708",
-      "sourceUrl": "https://doi.org/10.1021/acsaenm.6c00708",
-      "citationCount": 1,
-      "relevanceScore": 53,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "生物制造",
-        "酵母"
-      ],
-      "matchedYeast": [
-        "酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 55,
-      "journalScore": 47,
-      "journalQuartile": "Q1",
-      "journalArticleCount": 1,
-      "journalMedianCitationsPerYear": 1,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Mixed Fermentation Using &lt;i&gt;Saccharomyces cerevisiae&lt;/i&gt; var. &lt;i&gt;boulardii&lt;/i&gt; and Kombucha Culture as a Strategy for the Production of Mead with Antimicrobial Activity.",
-      "titleZh": "使用<i>酿酒酵母</i>变种进行混合发酵<i>boulardii</i> 和康普茶培养作为生产具有抗菌活性的蜂蜜酒的策略。",
-      "journal": "Foods (Basel, Switzerland)",
-      "targetJournal": "全部收录期刊",
-      "issn": "2304-8158",
-      "eissn": "2304-8158",
-      "year": 2026,
-      "date": "2026-08-17",
-      "authors": "Teixeira RD, de Souza HF, Costa AC, Teixeira FD, Alcântara RL, Brandi IV, Kamimura ES, Prista C.",
-      "doi": "10.3390/foods15162863",
-      "doiUrl": "https://doi.org/10.3390/foods15162863",
-      "pmid": "42650557",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42650557/",
-      "pmcid": "PMC13512192",
-      "abstract": "This study evaluated the antimicrobial activity of meads produced by mixed fermentation of Saccharomyces cerevisiae var. boulardii and a kombucha culture, using eucalyptus- and rosemary-monofloral honeys. Antimicrobial activity was investigated in vitro against pathogenic bacteria (Escherichia coli, Salmonella enterica, Listeria innocua, Staphylococcus aureus, and Bacillus cereus) and spoilage yeasts, over 28 days of storage. All tested matrices were autoclaved at 121 °C for 15 min before antimicrobial evaluation to eliminate viable fermentation microorganisms. Additionally, assays were conducted in simulated food systems at different substrate concentrations, characterizing organic acids, reducing sugars, and volatile compounds. Unfermented musts allowed survival of L. innocua and B. cereus, with rosemary honey showing stronger antimicrobial effects than eucalyptus. Kombucha exerted strong initial inhibition, possibly associated with its high organic acid concentrations, but did not completely inhibit the growth of Gram-positive bacteria. No pathogenic bacterial growth was detected in the fermented mead matrices, possibly due to reduced fermentable sugars, ethanol, organic acids, and other fermentation metabolites. Spoilage yeasts showed high tolerance to acid and osmotic stress, and efficacy decreased in substrate-rich systems. Importantly, the antimicrobial activity reported here refers specifically to autoclaved fermented matrices and does not necessarily apply to untreated fermented beverages.",
-      "abstractZh": "本研究评估了酿酒酵母混合发酵生产的蜂蜜酒的抗菌活性。布拉氏菌和康普茶文化，使用桉树和迷迭香单花蜂蜜。在储存超过 28 天的情况下，对病原菌（大肠杆菌、肠沙门氏菌、无害李斯特菌、金黄色葡萄球菌和蜡样芽孢杆菌）和腐败酵母的抗菌活性进行了体外研究。所有测试的基质在抗菌评估之前均在 121°C 下高压灭菌 15 分钟，以消除活的发酵微生物。此外，还在不同底物浓度的模拟食品系统中进行了测定，表征了有机酸、还原糖和挥发性化合物。未发酵的葡萄汁使无害乳杆菌和蜡状芽孢杆菌得以存活，迷迭香蜂蜜比桉树蜂蜜表现出更强的抗菌作用。康普茶发挥了很强的初始抑制作用，可能与其高有机酸浓度有关，但并没有完全抑制革兰氏阳性菌的生长。在发酵蜂蜜酒基质中未检测到致病菌生长，这可能是由于可发酵糖、乙醇、有机酸、",
-      "url": "https://doi.org/10.3390/foods15162863",
-      "sourceUrl": "https://doi.org/10.3390/foods15162863",
-      "citationCount": 0,
-      "relevanceScore": 71,
-      "relevanceLevel": "较高相关",
-      "organismKeywords": [
-        "酿酒酵母",
-        "布拉氏酵母",
-        "酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "酿酒酵母",
-        "布拉氏酵母",
-        "酵母",
-        "生物制造"
-      ],
-      "matchedYeast": [
-        "酿酒酵母",
-        "布拉氏酵母",
-        "酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 59,
-      "journalScore": 47,
-      "journalQuartile": "Q1",
-      "journalArticleCount": 33,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Optimization of fermentation parameters for the valorization of tomato pomace into biomass to produce single cell protein using Saccharomyces cerevisiae.",
-      "titleZh": "优化发酵参数，将番茄渣转化为生物质，利用酿酒酵母生产单细胞蛋白质。",
-      "journal": "Bioresources and bioprocessing",
-      "targetJournal": "全部收录期刊",
-      "issn": "2197-4365",
-      "eissn": "2197-4365",
-      "year": 2026,
-      "date": "2026-08-17",
-      "authors": "Akgun AS, Cabuk DS, Cinar D, Alp O, Kaya D, Guliyeva N, Ince BN, Gulcek D, Oztop MH.",
-      "doi": "10.1186/s40643-026-01115-3",
-      "doiUrl": "https://doi.org/10.1186/s40643-026-01115-3",
-      "pmid": "42606756",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42606756/",
-      "pmcid": "PMC13481906",
-      "abstract": "Tomato pomace, a byproduct of tomato processing industry, can be utilized through fermentation to produce single cell protein (SCP). In this study, fermentation parameters were optimized in a 3-L bioreactor using a full factorial design (FFD), to which a second order polynomial regression model was subsequently fitted to locate the optimum via response surface analysis. While pH, temperature, agitation speed and airflow rate were held constant, the effects of solid load, inoculum volume, and fermentation period were analyzed using a 3 × 3 × 5 experimental design. The resulting biomass was harvested, and its protein content was analyzed. Optimal conditions were identified as a 10.35% solid load and a 2.07% inoculum volume over a 5-day fermentation period. Under these optimized conditions, the model-predicted dry cell weight of 6.92 g/L was validated experimentally at 6.25 g/L, with protein content of 38.40%. These results demonstrate the effective valorization of tomato industry waste into a high value protein resource through optimized bioprocessing.",
-      "abstractZh": "番茄渣是番茄加工业的副产品，可通过发酵生产单细胞蛋白（SCP）。在本研究中，使用全因子设计 (FFD) 在 3 L 生物反应器中优化发酵参数，随后拟合二阶多项式回归模型以通过响应面分析找到最佳值。在 pH、温度、搅拌速度和气流速率保持恒定的情况下，使用 3 × 3 × 5 实验设计分析固体负载、接种量和发酵时间的影响。收获所得的生物质，并分析其蛋白质含量。最佳条件确定为在 5 天的发酵期内固含量为 10.35%，接种量为 2.07%。在这些优化条件下，模型预测的细胞干重为 6.92 g/L，经实验验证为 6.25 g/L，蛋白质含量为 38.40%。这些结果表明，通过优化的生物加工，可以有效地将番茄工业废物转化为高价值的蛋白质资源。",
-      "url": "https://doi.org/10.1186/s40643-026-01115-3",
-      "sourceUrl": "https://doi.org/10.1186/s40643-026-01115-3",
-      "citationCount": 0,
-      "relevanceScore": 67,
-      "relevanceLevel": "较高相关",
-      "organismKeywords": [
-        "酿酒酵母",
-        "酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "酿酒酵母",
-        "酵母",
-        "生物制造"
-      ],
-      "matchedYeast": [
-        "酿酒酵母",
-        "酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 57,
-      "journalScore": 45,
-      "journalQuartile": "Q1",
-      "journalArticleCount": 8,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Rationally designed indole-Thiosemicarbazides as potent Ergosterol-targeting antifungal agents against Candida spp.",
-      "titleZh": "合理设计的吲哚-氨基硫脲作为有效的麦角甾醇靶向抗真菌剂，可对抗念珠菌属。",
-      "journal": "Bioorganic chemistry",
-      "targetJournal": "全部收录期刊",
-      "issn": "0045-2068",
-      "eissn": "1090-2120",
-      "year": 2026,
-      "date": "2026-08-17",
-      "authors": "Vidyasagar, Kumari S, Patel RR, Chandra A, Shukla H, Tilak R, Singh SK, Singh M.",
-      "doi": "10.1016/j.bioorg.2026.110409",
-      "doiUrl": "https://doi.org/10.1016/j.bioorg.2026.110409",
-      "pmid": "42623913",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42623913/",
-      "pmcid": "",
-      "abstract": "The increasing antifungal resistance in Candida species highlights the critical need for new medications with unique mechanisms and antibiofilm properties. In this study, indole-thiosemicarbazide compounds were designed, synthesized, and evaluated against both sensitive and resistant strains of Candida. Compounds 3b, 3d, and 3i were most potent and among them, 3d and 3i showed strong activity against C. albicans, with MICs of 2.44 μg/mL, similar to fluconazole's 2.0 μg/mL. Compound 3b had broad-spectrum activity with MICs of 4.88 μg/mL against C. albicans, C. tropicalis, and C. auris. These compounds also exhibited activity against resistant strains. Biofilm assays showed 3d inhibited ∼90% of C. albicans and 83% of C. tropicalis biofilms, and reduced resistant C. tropicalis biofilms by 60%. Compound 3b exhibited broad antibiofilm activity, achieving 77-84% inhibition across species; 3i was most effective (∼92%) against sensitive C. albicans but less effective against resistant strains. Mechanistic experiments using qRT-PCR demonstrated significant downregulation of ERG11, a key gene in the ergosterol biosynthesis pathway in cell wall formation. ERG11 transcripts decreased by roughly 70%, 84%, and 90% compared with controls in 3b, 3d, and 3i, with 3i's effect comparable to fluconazole. X-ray analysis confirmed the molecular structure. Docking and molecular dynamics demonstrated stable binding for 3b, 3d, and 3i, with the greatest stable free energy for 3i at ΔG = -51.20 kcal/mol. The combined antifungal, antibiofilm, mechanistic, structural, and computational findings identify compound 3d as the most promising, highlighting indole-thiosemicarbazides as a valuable scaffold for ergosterol-targeted antifungals effective against drug-sensitive and resistant Candida.",
-      "abstractZh": "念珠菌物种不断增强的抗真菌耐药性凸显了对具有独特机制和抗生物膜特性的新药物的迫切需求。在这项研究中，设计、合成了吲哚-氨基硫脲化合物，并针对敏感和耐药念珠菌菌株进行了评估。化合物3b、3d和3i最有效，其中3d和3i对白色念珠菌表现出很强的活性，MIC为2.44 μg/mL，与氟康唑的2.0 μg/mL相似。化合物 3b 对白色念珠菌、热带念珠菌和耳念珠菌具有广谱活性，MIC 为 4.88 μg/mL。这些化合物还表现出对抗耐药菌株的活性。生物膜测定显示，3d 抑制了约 90% 的白色念珠菌和 83% 的热带念珠菌生物膜，并将耐药性热带念珠菌生物膜减少了 60%。化合物 3b 表现出广泛的抗生物膜活性，跨物种抑制率达 77-84%； 3i 对敏感的白色念珠菌最有效（~92%），但对耐药菌株的效果较差。使用 qRT-PCR 的机制实验表明 ERG11 显着下调，ERG11 是细胞壁形成中麦角甾醇生物合成途径的关键基因。 ERG11 转录本大致减少",
-      "url": "https://doi.org/10.1016/j.bioorg.2026.110409",
-      "sourceUrl": "https://doi.org/10.1016/j.bioorg.2026.110409",
-      "citationCount": 0,
-      "relevanceScore": 53,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "念珠菌"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "念珠菌",
-        "生物制造"
-      ],
-      "matchedYeast": [
-        "念珠菌"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 49,
-      "journalScore": 37,
-      "journalQuartile": "Q3",
-      "journalArticleCount": 1,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Exogenous vitamin D₂ relieves heat-induced growth suppression and remodels lipid metabolism in Saccharomyces cerevisiae.",
-      "titleZh": "",
-      "journal": "Microbial cell factories",
-      "targetJournal": "全部收录期刊",
-      "issn": "1475-2859",
-      "eissn": "1475-2859",
-      "year": 2026,
-      "date": "2026-08-16",
-      "authors": "Lin M, Zheng M, Chen K, Xu X, Chen L, Guo X, Le TN, Zhao M, Feng Y, Cai H.",
-      "doi": "10.1186/s12934-026-03095-7",
-      "doiUrl": "https://doi.org/10.1186/s12934-026-03095-7",
-      "pmid": "43015810",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43015810/",
-      "pmcid": "PMC13753277",
-      "abstract": "Heat stress is prevalent in industrial biomanufacturing processes including Baijiu brewing and bioethanol production. It disrupts the membrane structure and lipid homeostasis of Saccharomyces cerevisiae, interferes with genome-wide gene transcription and retards cell growth, thereby greatly lowering fermentation efficiency and product yields. There is an urgent demand for food-safe additives to alleviate heat-induced damage to industrial yeast. Although vitamin D₂ (VD₂) shares a similar sterol structure with endogenous yeast ergosterol, its regulatory effects on yeast under heat stress remain poorly understood. Here, we adopted an integrated strategy combining phenotypic characterization, lipidomics, transcriptomics and molecular docking to explore the protective effects and regulatory pathways of exogenous VD₂ against heat stress in S. cerevisiae. Phenotypic assays showed that VD₂ supplementation effectively alleviated heat-induced growth retardation, elevated intracellular glutathione peroxidase activity and reduced membrane injury. Lipidomic analysis revealed that VD₂ remodelled cellular lipid profiles by increasing triglyceride levels, decreasing phosphatidylcholine content and promoting sphingolipid synthesis. Transcriptomic results further demonstrated significant upregulation of key genes involved in the S-adenosylmethionine (SAM) metabolic axis. Integrated multi-omics data and molecular docking prediction support a tentative mechanistic hypothesis: VD₂ may interact with Opi3p and potentially interfere with its catalytic function, which could further drive downstream metabolic reprogramming. In conclusion, this study reveals that VD₂ alleviates heat-triggered growth suppression by remodelling the SAM-dependent lipid metabolic network. As a food-grade additive, VD₂ possesses promising potential to alleviate heat-induced growth retardation of yeast starters in industrial fermentation. Our findings provide a theoretical basis for developing natural additives to mitigate yeast heat damage and optimizing high-temperature fermentation bioprocesses.",
-      "abstractZh": "",
-      "url": "https://doi.org/10.1186/s12934-026-03095-7",
-      "sourceUrl": "https://doi.org/10.1186/s12934-026-03095-7",
-      "citationCount": 0,
-      "relevanceScore": 57,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "酿酒酵母",
-        "酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "酿酒酵母",
-        "酵母",
-        "生物制造"
-      ],
-      "matchedYeast": [
-        "酿酒酵母",
-        "酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 51,
-      "translationError": "Translation returned 429",
-      "journalScore": 46,
-      "journalQuartile": "Q1",
-      "journalArticleCount": 9,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Species Diversity and Epidemiological Trends of Candida Isolates Recovered From Vaginitis Cases.",
-      "titleZh": "从阴道炎病例中回收的念珠菌分离株的物种多样性和流行病学趋势。",
-      "journal": "Cureus",
-      "targetJournal": "全部收录期刊",
-      "issn": "2168-8184",
-      "eissn": "2168-8184",
-      "year": 2026,
-      "date": "2026-08-16",
-      "authors": "Pawar SA, Karande GS, Patil SR.",
-      "doi": "10.7759/cureus.114632",
-      "doiUrl": "https://doi.org/10.7759/cureus.114632",
-      "pmid": "42750918",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42750918/",
-      "pmcid": "",
-      "abstract": "Background Vulvovaginal candidiasis (VVC) is the most prevalent cause of vaginitis among women of reproductive age. Although Candida albicans remains the predominant pathogen, an increasing prevalence of non-albicans Candida (NAC) species has been reported, necessitating accurate species identification for appropriate management. The aim of the present study was to determine the epidemiological profile and species diversity of Candida isolates from women with vaginitis and to characterize their identification using conventional phenotypic methods and CHROMagar Candida. Methods A descriptive cross-sectional study was conducted by the Department of Microbiology in collaboration with the Department of Obstetrics and Gynecology at Krishna Institute of Medical Sciences, Krishna Vishwa Vidyapeeth and Krishna Hospital and Medical Research Centre, Karad, India. A total of 428 high vaginal swab specimens were collected from women with clinically suspected vaginitis between reproductive ages. Samples were processed by direct microscopy, culture on Sabouraud's dextrose agar, Gram staining, germ tube testing, carbohydrate fermentation testing, and CHROMagar Candida for species identification. Descriptive statistics were used to analyze the data and were presented as frequencies and percentages. Results Among 428 women with suspected vaginitis, 127 (29.67%) were culture-positive for Candida species. The majority of cases occurred in the 18-28-year age group (55.12%). Pregnant women accounted for 86 (67.72%) cases, while 41 (32.28%) were not pregnant. Species identification revealed Candida albicans as the most common isolate (47.24%), followed by Candida krusei (25.20%), Candida tropicalis (16.54%), and Candida glabrata (11.02%). Overall, NAC species made up 52.76% of the isolates. CHROMagar Candida enabled quick presumptive identification of Candida species based on their characteristic colony pigmentation, and the results corresponded with the criteria obtained through conventional phenotypic methods. Conclusions VVC remains a significant cause of vaginitis, particularly among young reproductive-age and pregnant women. Although C. albicans was the most common individual species, NAC species collectively accounted for a higher proportion of isolates, highlighting the substantial burden of NAC species and the importance of routine species-level identification. CHROMagar Candida may serve as a useful complementary presumptive phenotypic method for species differentiation in routine laboratory practice.",
-      "abstractZh": "背景 外阴阴道念珠菌病（VVC）是育龄妇女阴道炎的最常见原因。尽管白色念珠菌仍然是主要病原体，但据报道，非白色念珠菌 (NAC) 物种的患病率不断增加，因此需要准确的物种鉴定以进行适当的管理。本研究的目的是确定患有阴道炎的女性中念珠菌分离株的流行病学概况和物种多样性，并使用传统表型方法和科玛嘉念珠菌来表征其鉴定。方法 微生物学系与印度 Krishna Vishwa Vidyapeeth 克里希纳医学科学研究所妇产科以及印度卡拉德克里希纳医院和医学研究中心合作进行了一项描述性横断面研究。总共从育龄期患有临床疑似阴道炎的女性中采集了 428 份高位阴道拭子标本。通过直接显微镜、沙氏葡萄糖琼脂培养、革兰氏染色、胚芽管测试、碳水化合物发酵测试和科玛嘉念珠菌进行物种鉴定来处理样品。",
-      "url": "https://doi.org/10.7759/cureus.114632",
-      "sourceUrl": "https://doi.org/10.7759/cureus.114632",
-      "citationCount": 0,
-      "relevanceScore": 53,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "念珠菌"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "念珠菌",
-        "生物制造"
-      ],
-      "matchedYeast": [
-        "念珠菌"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 49,
-      "journalScore": 37,
-      "journalQuartile": "Q3",
-      "journalArticleCount": 1,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
     }
   ],
   "updateState": {
     "running": false,
-    "lastMessage": "更新完成，共 694 篇",
-    "lastStartedAt": "2026-11-29T08:11:38.876Z",
-    "lastFinishedAt": "2026-11-29T08:13:15.417Z",
+    "lastMessage": "更新完成，共 705 篇",
+    "lastStartedAt": "2026-12-02T22:16:07.344Z",
+    "lastFinishedAt": "2026-12-02T22:18:05.704Z",
     "nextRunAt": null,
     "progress": 100
   }
