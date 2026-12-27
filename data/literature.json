@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:55:33.179Z",
+  "updatedAt": "2026-12-27T06:47:22.524Z",
   "settings": {
     "fromYear": 2020,
     "pageSize": 500,
@@ -553,6 +553,109 @@
       "journalScore": 46,
       "journalQuartile": "Q1",
       "journalArticleCount": 5,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Genome-enabled breeding of industrial yeasts through functional amino acid engineering.",
+      "titleZh": "",
+      "journal": "FEMS yeast research",
+      "targetJournal": "全部收录期刊",
+      "issn": "1567-1356",
+      "eissn": "1567-1364",
+      "year": 2026,
+      "date": "2026-12-26",
+      "authors": "Takagi H.",
+      "doi": "10.1093/femsyr/foag073",
+      "doiUrl": "https://doi.org/10.1093/femsyr/foag073",
+      "pmid": "43242524",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43242524/",
+      "pmcid": "",
+      "abstract": "The completion of the Saccharomyces cerevisiae genome sequence and advances in whole-genome analysis have accelerated our understanding of yeast metabolism and enabled the rational improvement of industrial strains. Amino acid metabolism is particularly important because amino acids contribute to cellular stress tolerance, flavor formation, and the nutritional composition of fermented products and yeast-derived ingredients. Although resistance to toxic amino acid analogues has long been used to isolate amino acid-overproducing mutants, identifying causative mutations was often challenging before the genomic era. In this minireview, I summarize studies on breeding amino acid-overproducing yeasts and identifying or designing beneficial mutations through whole-genome sequencing, candidate-gene analysis, and structure-guided protein engineering. Functional analyses and structural modeling of mutant enzymes revealed mechanisms underlying the overproduction of proline, ornithine, isoleucine, valine, leucine, phenylalanine, lysine, threonine, methionine, and related compounds. In many cases, amino acid substitutions reduced sensitivity to feedback inhibition, enhancing amino acid biosynthesis. These findings led to the concept of \"functional amino acid engineering,\" which aims to improve fermentation performance, flavor diversity, and the nutritional composition of yeast biomass and fermented products. This minireview highlights how genome-enabled research has transformed classical yeast breeding into a more mechanistically informed approach and discusses future opportunities for food fermentation and sustainable biotechnology.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1093/femsyr/foag073",
+      "sourceUrl": "https://doi.org/10.1093/femsyr/foag073",
+      "citationCount": 0,
+      "relevanceScore": 64,
+      "relevanceLevel": "较高相关",
+      "organismKeywords": [
+        "酵母",
+        "酿酒酵母",
+        "念珠菌"
+      ],
+      "technologyKeywords": [
+        "蛋白质工程",
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "酵母",
+        "酿酒酵母",
+        "念珠菌",
+        "蛋白质工程",
+        "生物制造"
+      ],
+      "matchedYeast": [
+        "酵母",
+        "酿酒酵母",
+        "念珠菌"
+      ],
+      "matchedSynbio": [
+        "蛋白质工程",
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 55,
+      "translationError": "Translation returned 429",
+      "journalScore": 46,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 2,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "TcMYB73 serves as a critical node integratiating jasmonate and salicylic acid signaling to regulate paclitaxel biosynthesis.",
+      "titleZh": "",
+      "journal": "Gene",
+      "targetJournal": "全部收录期刊",
+      "issn": "0378-1119",
+      "eissn": "1879-0038",
+      "year": 2026,
+      "date": "2026-12-25",
+      "authors": "Liu D, Wu Y, Xing C, Shang B, Zhou Z, Wan W.",
+      "doi": "10.1016/j.gene.2026.150562",
+      "doiUrl": "https://doi.org/10.1016/j.gene.2026.150562",
+      "pmid": "43241906",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43241906/",
+      "pmcid": "",
+      "abstract": "Paclitaxel is a clinically vital anticancer metabolite from Taxus species. Its biosynthesis can be induced by jasmonic acid (JA) and salicylic acid (SA), yet the crosstalk mechanism between these two hormones remains elusive. Our previous study showed that methyl jasmonate (MeJA) and SA synergistically enhance taxane accumulation in Taxus needles, and TcMYB73, a transcription factor involved in SA-induced paclitaxel biosynthesis, may participate in this process. This study aimed to explore whether TcMYB73 mediates JA signaling and integrates SA and JA pathways to regulate paclitaxel biosynthesis. Genetic manipulation revealed that TcMYB73 affects the expression of core JA signaling genes TcMYC2a and TcJAZ3. Yeast one-hybrid, ChIP-qPCR and dual-luciferase assays demonstrated that TcMYB73 directly binds and activates the promoters of TcJAZ3 and TcMYC2a. Meanwhile, TcMYC2a targets the TcMYB73 promoter and forms a positive feedback loop. TcMYB73 responds to both SA and JA, integrates the two hormone signals via transcriptional regulation and feedback amplification, and acts as a central hub in paclitaxel biosynthesis. These findings reveal the molecular mechanism underlying SA-JA crosstalk in regulating paclitaxel metabolism.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.gene.2026.150562",
+      "sourceUrl": "https://doi.org/10.1016/j.gene.2026.150562",
+      "citationCount": 0,
+      "relevanceScore": 53,
+      "relevanceLevel": "相关",
+      "organismKeywords": [
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造"
+      ],
+      "mainKeywords": [
+        "生物制造",
+        "酵母"
+      ],
+      "matchedYeast": [
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造"
+      ],
+      "included": true,
+      "articleScore": 49,
+      "translationError": "Translation returned 429",
+      "journalScore": 41,
+      "journalQuartile": "Q2",
+      "journalArticleCount": 2,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -1755,7 +1858,7 @@
       "articleScore": 60,
       "journalScore": 46,
       "journalQuartile": "Q1",
-      "journalArticleCount": 1,
+      "journalArticleCount": 2,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -2545,7 +2648,7 @@
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
-      "title": "Opposing Roles of Heat Shock Transcription Factors SmHSFA5a and SmHSFB1 in Regulating Thermotolerance and Anthocyanin Biosynthesis in Eggplant (Solanum melongena L.).",
+      "title": "Opposing roles of heat shock transcription factors SmHSFA5a and SmHSFB1 in regulating thermotolerance and anthocyanin biosynthesis in eggplant (Solanum melongena L.).",
       "titleZh": "热休克转录因子 SmHSFA5a 和 SmHSFB1 在调节茄子耐热性和花青素生物合成中的相反作用。",
       "journal": "Plant science : an international journal of experimental plant biology",
       "targetJournal": "全部收录期刊",
@@ -11314,9 +11417,9 @@
       ],
       "included": true,
       "articleScore": 55,
-      "journalScore": 42,
+      "journalScore": 41,
       "journalQuartile": "Q2",
-      "journalArticleCount": 1,
+      "journalArticleCount": 2,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -33816,55 +33919,6 @@
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
-      "title": "A Nemertean-Derived Peptide Toxin Exhibits Oral Insecticidal Activity Against &lt;i&gt;Spodoptera litura&lt;/i&gt;.",
-      "titleZh": "纽虫衍生的肽毒素对斜纹夜蛾具有口服杀虫活性。",
-      "journal": "Marine drugs",
-      "targetJournal": "全部收录期刊",
-      "issn": "1660-3397",
-      "eissn": "1660-3397",
-      "year": 2026,
-      "date": "2026-09-04",
-      "authors": "Wu W, Liu Y, Jiang Q, Cai Y, Li X.",
-      "doi": "10.3390/md24090310",
-      "doiUrl": "https://doi.org/10.3390/md24090310",
-      "pmid": "42783903",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42783903/",
-      "pmcid": "PMC13608833",
-      "abstract": "Spodoptera litura is a polyphagous lepidopteran pest with rapidly evolving insecticide resistance. Peptide toxins from venomous organisms, many stabilized by the inhibitor cystine knot motif, offer bioinsecticidal potential but show limited oral efficacy. Seven previously reported candidates were recombinantly produced in Pichia pastoris and screened against S. litura by injection and leaf-disc feeding bioassays, followed by whole-plant spray assays. The marine nemertean toxin nemertide α-1, designated A1, showed the strongest oral activity, with a median lethal concentration of 3.97 μg μL-1. Conversely, the engineered spider-venom peptide U1-AGTX-Ta1b R9Q (T1) was most toxic by injection but showed no detectable oral activity, demonstrating that injection toxicity did not predict oral efficacy. High-cell-density fermentation yielded an estimated A1 titer of 1.20 g L-1. Whole-plant foliar application of A1 showed concentration-dependent efficacy. Mortality reached 92.07% at 8 μg μL-1, whereas lower concentrations suppressed larval growth, reducing the mean weight of surviving larvae by 41.55% and 67.58% at 1 and 2 μg μL-1, respectively, and mitigated feeding damage. These findings extend the documented oral insecticidal spectrum of nemertide α-1 to S. litura and demonstrate whole-plant efficacy following foliar application, supporting its development as an active ingredient for foliar-applied peptide bioinsecticides.",
-      "abstractZh": "斜纹夜蛾是一种多食性鳞翅目害虫，具有快速进化的杀虫剂抗性。来自有毒生物体的肽毒素，许多由抑制剂胱氨酸结基序稳定，具有生物杀虫潜力，但口服功效有限。先前报道的七种候选物是在毕赤酵母中重组产生的，并通过注射和叶盘饲喂生物测定以及随后的全植物喷雾测定来针对斜纹夜蛾进行筛选。海洋纽虫毒素纽虫肽α-1，命名为A1，表现出最强的口服活性，中位致死浓度为3.97 μg μL-1。相反，工程蜘蛛毒肽 U1-AGTX-Ta1b R9Q (T1) 注射时毒性最大，但未显示出可检测到的口服活性，这表明注射毒性并不能预测口服功效。高细胞密度发酵产生的 A1 效价估计为 1.20 g L-1。 A1 的全株叶面施用显示出浓度依赖性功效。 8 μg μL-1 时死亡率达到 92.07%，而较低浓度抑制幼虫生长，1 和 2 μg μL-1 时存活幼虫的平均重量分别降低 41.55% 和 67.58%，并减轻摄食损害。这些发现",
-      "url": "https://doi.org/10.3390/md24090310",
-      "sourceUrl": "https://doi.org/10.3390/md24090310",
-      "citationCount": 0,
-      "relevanceScore": 42,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "毕赤酵母",
-        "念珠菌"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "毕赤酵母",
-        "念珠菌",
-        "生物制造"
-      ],
-      "matchedYeast": [
-        "毕赤酵母",
-        "念珠菌"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 43,
-      "journalScore": 32,
-      "journalQuartile": "Q4",
-      "journalArticleCount": 1,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
       "title": "Enhanced heat tolerance and ethanol production of industrial Saccharomyces cerevisiae via replacement of the CDC15 gene.",
       "titleZh": "通过替换 CDC15 基因增强工业酿酒酵母的耐热性和乙醇生产。",
       "journal": "Microbial cell factories",
@@ -34011,9 +34065,9 @@
   ],
   "updateState": {
     "running": false,
-    "lastMessage": "更新完成，共 688 篇",
-    "lastStartedAt": "2026-12-26T06:53:56.547Z",
-    "lastFinishedAt": "2026-12-26T06:55:33.179Z",
+    "lastMessage": "更新完成，共 689 篇",
+    "lastStartedAt": "2026-12-27T06:46:35.610Z",
+    "lastFinishedAt": "2026-12-27T06:47:22.524Z",
     "nextRunAt": null,
     "progress": 100
   }
