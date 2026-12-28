@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:47:22.524Z",
+  "updatedAt": "2026-12-28T07:39:16.244Z",
   "settings": {
     "fromYear": 2020,
     "pageSize": 500,
@@ -557,6 +557,62 @@
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
+      "title": "Development of a Fusion gRNA-Mediated Dual Cas Genome Editing Platform in Rhodotorula toruloides.",
+      "titleZh": "",
+      "journal": "Biotechnology and bioengineering",
+      "targetJournal": "全部收录期刊",
+      "issn": "0006-3592",
+      "eissn": "1097-0290",
+      "year": 2026,
+      "date": "2026-12-26",
+      "authors": "Qiu H, Hu L, Dong M, Meng Z, Wen K, Zuo J, Yu D, Luo Y, Cao M.",
+      "doi": "10.1002/bit.70484",
+      "doiUrl": "https://doi.org/10.1002/bit.70484",
+      "pmid": "43243421",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43243421/",
+      "pmcid": "",
+      "abstract": "Rhodotorula toruloides is a promising oleaginous yeast with industrial potential. However, its development as a microbial cell factory is constrained by the lack of versatile genome-editing tools. Although CRISPR/Cas9 has been implemented in R. toruloides, tools for multiplex genome editing and DNA fragment deletion remain lacking. Here, we describe an efficient CRISPR/Cas12a (Cpf1) genome editing system in R. toruloides IFO0880 that achieved a triple-gene editing efficiency of 64.6%. We further developed a fusion guide RNA (fgRNA) comprising a gRNA (corresponding to Cas9) and a crRNA (corresponding to Cas12a), which is recognized by both Cas9 and Cas12a proteins and enables fragment deletion in R. toruloides. Using this system, a genomic fragment of approximately 2 kb was precisely excised, with a deletion efficiency of approximately 34.0%. Together, these CRISPR/Cas12a and fgRNA-mediated dual Cas systems provide a robust toolset for metabolic engineering and the functional analysis of sizable genomic regions.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1002/bit.70484",
+      "sourceUrl": "https://doi.org/10.1002/bit.70484",
+      "citationCount": 0,
+      "relevanceScore": 70,
+      "relevanceLevel": "较高相关",
+      "organismKeywords": [
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "基因组编辑",
+        "代谢工程",
+        "CRISPR",
+        "细胞工厂"
+      ],
+      "mainKeywords": [
+        "基因组编辑",
+        "酵母",
+        "代谢工程",
+        "CRISPR",
+        "细胞工厂"
+      ],
+      "matchedYeast": [
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "基因组编辑",
+        "代谢工程",
+        "CRISPR",
+        "细胞工厂"
+      ],
+      "included": true,
+      "articleScore": 59,
+      "translationError": "Translation returned 429",
+      "journalScore": 45,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 5,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
       "title": "Genome-enabled breeding of industrial yeasts through functional amino acid engineering.",
       "titleZh": "",
       "journal": "FEMS yeast research",
@@ -705,6 +761,59 @@
       "journalScore": 49,
       "journalQuartile": "Q1",
       "journalArticleCount": 17,
+      "journalMedianCitationsPerYear": 0,
+      "journalMetricSource": "站内同主题文献动态分区"
+    },
+    {
+      "title": "Effects of Issatchenkia terricola and Saccharomyces cerevisiae co-fermentation strategies on the flavor and metabolic profiles of Lonicera caerulea wine.",
+      "titleZh": "",
+      "journal": "Food chemistry",
+      "targetJournal": "全部收录期刊",
+      "issn": "1873-7072",
+      "eissn": "1873-7072",
+      "year": 2026,
+      "date": "2026-12-23",
+      "authors": "Qian L, Nan S, Chen Y, Fan Z, Wang M, Bao Y, Wang J.",
+      "doi": "10.1016/j.foodchem.2026.152845",
+      "doiUrl": "https://doi.org/10.1016/j.foodchem.2026.152845",
+      "pmid": "43243046",
+      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43243046/",
+      "pmcid": "",
+      "abstract": "This study explored the effects of co-fermentation with Issatchenkia terricola (I. terricola) and Saccharomyces cerevisiae (S. cerevisiae) on the physicochemical parameters, volatile compounds, and metabolites of Lonicera caerulea (L. caerulea) wine. Co-fermentation effectively reduced titratable acidity and retained stable ethanol content while improving color metrics. Sensory evaluation confirmed that the co-fermented wine displayed the highest scores for floral, fruity, and alcoholic attributes, together with the lowest perceived sourness. A total of 102 volatile compounds were identified. Co-fermentation increased desirable esters, particularly ethyl caprylate, ethyl caprate, and phenethyl acetate, while reducing off-flavor compounds. Metabolomics revealed that co-fermentation exhibited in the highest number of differential metabolites, particularly amino acids and derivatives. Several key metabolic pathways were enriched, and five crucial differential metabolic pathways were identified as contributors to flavor formation. These findings demonstrated that co-fermentation with I. terricola and S. cerevisiae was effective in improving the overall quality of L. caerulea wine.",
+      "abstractZh": "",
+      "url": "https://doi.org/10.1016/j.foodchem.2026.152845",
+      "sourceUrl": "https://doi.org/10.1016/j.foodchem.2026.152845",
+      "citationCount": 0,
+      "relevanceScore": 70,
+      "relevanceLevel": "较高相关",
+      "organismKeywords": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "technologyKeywords": [
+        "生物制造",
+        "代谢工程"
+      ],
+      "mainKeywords": [
+        "酿酒酵母",
+        "酵母",
+        "生物制造",
+        "代谢工程"
+      ],
+      "matchedYeast": [
+        "酿酒酵母",
+        "酵母"
+      ],
+      "matchedSynbio": [
+        "生物制造",
+        "代谢工程"
+      ],
+      "included": true,
+      "articleScore": 59,
+      "translationError": "Translation returned 429",
+      "journalScore": 48,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -2100,7 +2209,7 @@
       "articleScore": 43,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -2900,7 +3009,7 @@
       "articleScore": 62,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -2949,7 +3058,7 @@
       "articleScore": 51,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -3880,7 +3989,7 @@
       "articleScore": 55,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4373,7 +4482,7 @@
       "articleScore": 49,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -4572,7 +4681,7 @@
       "articleScore": 51,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -5411,7 +5520,7 @@
       "articleScore": 57,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -6342,7 +6451,7 @@
       "articleScore": 57,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -7026,7 +7135,7 @@
       "articleScore": 57,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -7225,7 +7334,7 @@
       "articleScore": 57,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -7706,7 +7815,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -8153,7 +8262,7 @@
       "articleScore": 57,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9032,7 +9141,7 @@
       "included": true,
       "articleScore": 57,
       "journalScore": 44,
-      "journalQuartile": "Q1",
+      "journalQuartile": "Q2",
       "journalArticleCount": 1,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
@@ -9193,9 +9302,9 @@
       ],
       "included": true,
       "articleScore": 55,
-      "journalScore": 43,
-      "journalQuartile": "Q2",
-      "journalArticleCount": 4,
+      "journalScore": 45,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 5,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9584,7 +9693,7 @@
       "articleScore": 55,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9725,7 +9834,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -9964,7 +10073,7 @@
       "articleScore": 55,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -10154,7 +10263,7 @@
       "articleScore": 49,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -10494,7 +10603,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12796,7 +12905,7 @@
       "articleScore": 57,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12891,7 +13000,7 @@
       "articleScore": 55,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -12940,7 +13049,7 @@
       "articleScore": 51,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -13286,7 +13395,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -13384,7 +13493,7 @@
       "articleScore": 57,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -14959,7 +15068,7 @@
       "articleScore": 57,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -15253,7 +15362,7 @@
       "articleScore": 51,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -16289,7 +16398,7 @@
       "articleScore": 55,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -16384,7 +16493,7 @@
       "articleScore": 55,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -16687,7 +16796,7 @@
       "articleScore": 56,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -17322,7 +17431,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -17464,9 +17573,9 @@
       ],
       "included": true,
       "articleScore": 51,
-      "journalScore": 43,
-      "journalQuartile": "Q2",
-      "journalArticleCount": 4,
+      "journalScore": 45,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 5,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -17558,7 +17667,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -17606,7 +17715,7 @@
       "included": true,
       "articleScore": 57,
       "journalScore": 44,
-      "journalQuartile": "Q1",
+      "journalQuartile": "Q2",
       "journalArticleCount": 1,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
@@ -18250,7 +18359,7 @@
       "articleScore": 51,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -20748,7 +20857,7 @@
       "articleScore": 49,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 6,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -21037,7 +21146,7 @@
       "articleScore": 54,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 6,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -21484,7 +21593,7 @@
       "articleScore": 55,
       "journalScore": 42,
       "journalQuartile": "Q2",
-      "journalArticleCount": 2,
+      "journalArticleCount": 1,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -21738,7 +21847,7 @@
       "articleScore": 61,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 6,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -22384,7 +22493,7 @@
       "articleScore": 57,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -22482,7 +22591,7 @@
       "articleScore": 51,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -22917,7 +23026,7 @@
       "articleScore": 49,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -23200,9 +23309,9 @@
       ],
       "included": true,
       "articleScore": 51,
-      "journalScore": 43,
-      "journalQuartile": "Q2",
-      "journalArticleCount": 4,
+      "journalScore": 45,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 5,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -24135,7 +24244,7 @@
       "included": true,
       "articleScore": 53,
       "journalScore": 41,
-      "journalQuartile": "Q2",
+      "journalQuartile": "Q3",
       "journalArticleCount": 1,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
@@ -26798,7 +26907,7 @@
       "articleScore": 49,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 6,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -27733,7 +27842,7 @@
       "articleScore": 51,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -28076,7 +28185,7 @@
       "articleScore": 54,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 6,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -28126,9 +28235,9 @@
       ],
       "included": true,
       "articleScore": 52,
-      "journalScore": 43,
-      "journalQuartile": "Q2",
-      "journalArticleCount": 4,
+      "journalScore": 45,
+      "journalQuartile": "Q1",
+      "journalArticleCount": 5,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -28151,7 +28260,7 @@
       "abstractZh": "超高场核磁共振波谱仪的日益普及，为通过固态核磁共振表征复杂且结构异质的生物组件（包括脂质膜、细胞壁，甚至完整细胞）提供了新的机会。在这里，我们研究了使用 1.2 GHz (28.2 T) 光谱仪（目前市售的最高磁场）来分析完整的酿酒酵母细胞。芽殖酵母是一种实验上易于处理的真核模型生物，广泛应用于生物技术和工业发酵。其细胞壁多糖的表征对于了解细胞完整性、应激反应和应变依赖性功能特性至关重要。我们比较了在慢速魔角旋转 (11 kHz) 条件下以 1.2 GHz 和 600 MHz 记录的一维和二维碳检测固态 NMR 实验，以评估光谱分辨率的增益。在代表性的多糖共振中，在 1.2 GHz 时，线宽（以 ppm 为单位）减少了约 30-35%。此外，在快速魔角旋转（100 kHz）下在 1.2 GHz 下进行的质子检测实验启用了交流",
       "url": "https://doi.org/10.1016/j.ssnmr.2026.102139",
       "sourceUrl": "https://doi.org/10.1016/j.ssnmr.2026.102139",
-      "citationCount": 0,
+      "citationCount": 1,
       "relevanceScore": 57,
       "relevanceLevel": "相关",
       "organismKeywords": [
@@ -28174,11 +28283,11 @@
         "生物制造"
       ],
       "included": true,
-      "articleScore": 51,
-      "journalScore": 39,
-      "journalQuartile": "Q3",
+      "articleScore": 57,
+      "journalScore": 48,
+      "journalQuartile": "Q1",
       "journalArticleCount": 1,
-      "journalMedianCitationsPerYear": 0,
+      "journalMedianCitationsPerYear": 1,
       "journalMetricSource": "站内同主题文献动态分区"
     },
     {
@@ -29022,7 +29131,7 @@
       "articleScore": 49,
       "journalScore": 45,
       "journalQuartile": "Q1",
-      "journalArticleCount": 7,
+      "journalArticleCount": 6,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -29754,7 +29863,7 @@
       "articleScore": 59,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -31233,7 +31342,7 @@
       "articleScore": 56,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -31610,7 +31719,7 @@
       "articleScore": 57,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -32473,7 +32582,7 @@
       "articleScore": 59,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -33395,7 +33504,7 @@
       "articleScore": 51,
       "journalScore": 49,
       "journalQuartile": "Q1",
-      "journalArticleCount": 19,
+      "journalArticleCount": 18,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -33773,7 +33882,7 @@
       "articleScore": 55,
       "journalScore": 48,
       "journalQuartile": "Q1",
-      "journalArticleCount": 22,
+      "journalArticleCount": 23,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
     },
@@ -33917,157 +34026,13 @@
       "journalArticleCount": 16,
       "journalMedianCitationsPerYear": 0,
       "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Enhanced heat tolerance and ethanol production of industrial Saccharomyces cerevisiae via replacement of the CDC15 gene.",
-      "titleZh": "通过替换 CDC15 基因增强工业酿酒酵母的耐热性和乙醇生产。",
-      "journal": "Microbial cell factories",
-      "targetJournal": "全部收录期刊",
-      "issn": "1475-2859",
-      "eissn": "1475-2859",
-      "year": 2026,
-      "date": "2026-09-04",
-      "authors": "Chen X, Chen D, Lu Q, Chen Y, Lu Z, Zhang S.",
-      "doi": "10.1186/s12934-026-03112-9",
-      "doiUrl": "https://doi.org/10.1186/s12934-026-03112-9",
-      "pmid": "43086886",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43086886/",
-      "pmcid": "PMC13811084",
-      "abstract": "BackgroundCDC15 is an important gene involved in mitotic exit and cytokinesis in S. cerevisiae. However, its additional functions remain unclear. Comparative genomics analysis between the fast-growing strain MC15 and the high-ethanol-producing strain MF01 revealed CDC15 as a significant sequence-divergent gene. Given this divergence, we hypothesized that replacing CDC15 in MF01 with the MC15 allele could enhance growth rate-a key trait for industrial production strains, as higher cell density reduces microbial contamination, shortens fermentation cycles, and improves overall efficiency.ResultsThe CDC15 mutation significantly improved cell viability on solid medium at 50-54 °C. In liquid culture, the MT entered the stationary phase 8 h earlier than WT. Furthermore, the maximum cell densities achieved by MT at 30 °C, 37 °C and 41 °C increased by 37, 57, 155%, respectively, compared to WT. Unexpectedly, CDC15 mutation caused ethanol yields to increase by 26.41% using sucrose and 29.56% using molasses as carbon sources at 30 °C. Notably, MT cells maintained normal morphology at 41 °C, whereas WT displayed cell adhesion. The intracellular trehalose content in MT was 4.8 times higher than that in WT at 41 °C (p = 0.014). Homology modeling indicated that the Phe626→Leu626 mutation in Cdc15p of MT may contribute to structural stability. Collectively, this structural stabilization and the concomitant accumulation of trehalose likely contribute to MT's superior heat resistance.ConclusionsThis study provides more detailed information about the function of CDC15 and suggests some clues to efficiently improve the performance of industrial yeast strains.",
-      "abstractZh": "背景CDC15是酿酒酵母中参与有丝分裂退出和胞质分裂的重要基因。然而，其附加功能仍不清楚。快速生长菌株 MC15 和高产乙醇菌株 MF01 之间的比较基因组学分析表明 CDC15 是一个显着的序列趋异基因。鉴于这种差异，我们假设用 MC15 等位基因替换 MF01 中的 CDC15 可以提高生长速率（这是工业生产菌株的一个关键性状），因为更高的细胞密度可减少微生物污染、缩短发酵周期并提高整体效率。结果 CDC15 突变显着提高了 50-54 °C 固体培养基上的细胞活力。在液体培养中，MT比WT早8小时进入稳定期。此外，与 WT 相比，MT 在 30 °C、37 °C 和 41 °C 下实现的最大细胞密度分别增加了 37%、57%、155%。出乎意料的是，CDC15突变导致在30℃下，使用蔗糖作为碳源的乙醇产量增加了26.41%，使用糖蜜作为碳源的乙醇产量增加了29.56%。值得注意的是，MT 细胞在 41 °C 下保持正常形态，而 WT 则显示细胞粘附。 MT细胞内海藻糖含量是普通细胞的4.8倍",
-      "url": "https://doi.org/10.1186/s12934-026-03112-9",
-      "sourceUrl": "https://doi.org/10.1186/s12934-026-03112-9",
-      "citationCount": 0,
-      "relevanceScore": 57,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "酿酒酵母",
-        "酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "酿酒酵母",
-        "酵母",
-        "生物制造"
-      ],
-      "matchedYeast": [
-        "酿酒酵母",
-        "酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 51,
-      "journalScore": 45,
-      "journalQuartile": "Q1",
-      "journalArticleCount": 7,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Statistical Optimization of Solid-State Fermentation Conditions of Chinese Herbal Medicine by Compound Probiotics.",
-      "titleZh": "复合益生菌中草药固态发酵条件的统计优化。",
-      "journal": "Journal of microbiology and biotechnology",
-      "targetJournal": "全部收录期刊",
-      "issn": "1017-7825",
-      "eissn": "1738-8872",
-      "year": 2026,
-      "date": "2026-09-04",
-      "authors": "Liu H, Zhang Z, Zhou C, Zhang D.",
-      "doi": "10.4014/jmb.2606.06005",
-      "doiUrl": "https://doi.org/10.4014/jmb.2606.06005",
-      "pmid": "43078772",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/43078772/",
-      "pmcid": "PMC13808864",
-      "abstract": "Fermentation has been widely used as an effective progress to enhance the extraction of active compounds from Chinese herbal medicine (CHM). In this study, the fermentation conditions for solid-state fermentation of CHM using compound probiotics were optimized through one-factor-at-a-time experiments, response surface methodology and principal component analysis. The optimal inoculation ratio of Bacillus subtilis (B. subtilis), Saccharomyces cerevisiae (S. cerevisiae), and Lactiplantibacillus plantarum (L. plantarum) was determined to be 3:1:1, and the optimal solid-liquid ratio, fermentation temperature, and fermentation time were determined as 1:2.05 (g/mL), 35.3°C, and 38.8 h, respectively. Under these optimized conditions, the viable counts of B. subtilis, S. cerevisiae, and L. plantarum reached (2.47 ± 0.03) × 107 CFU/g, (3.47 ± 0.01) × 108 CFU/g, and (2.85 ± 0.02) × 108 CFU/g, respectively; the contents of flavonoid, total phenol, and polysaccharide were 4.26 ± 0.04 mg/g, 17.23 ± 0.06 mg/g, and 56.84 ± 0.22 mg/g, respectively. These findings provide valuable technical insights into the solid-state fermentation of CHM by compound probiotics and highlight its potential for application in the livestock industry.",
-      "abstractZh": "发酵作为提高中草药（CHM）活性成分提取的有效方法已被广泛应用。本研究通过单因素实验、响应面法和主成分分析，对复合益生菌固态发酵中药的发酵条件进行了优化。确定枯草芽孢杆菌（B. subtilis）、酿酒酵母（S. cerevisiae）、植物乳杆菌（L. plantarum）的最佳接种比例为3:1:1，最佳料液比、发酵温度、发酵时间为1:2.05（g/mL）、35.3℃、38.8分别为h。在此优化条件下，枯草芽孢杆菌、酿酒酵母和植物乳杆菌的活菌数分别达到（2.47±0.03）×107CFU/g、（3.47±0.01）×108CFU/g和（2.85±0.02）×108CFU/g；黄酮、总酚、多糖的含量分别为4.26±0.04 mg/g、17.23±0.06 mg/g、56.84±0.22 mg/g。这些研究结果为复合益生菌固态发酵中药材提供了有价值的技术见解，并凸显了其应用潜力。",
-      "url": "https://doi.org/10.4014/jmb.2606.06005",
-      "sourceUrl": "https://doi.org/10.4014/jmb.2606.06005",
-      "citationCount": 0,
-      "relevanceScore": 57,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "酿酒酵母",
-        "酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "生物制造",
-        "酿酒酵母",
-        "酵母"
-      ],
-      "matchedYeast": [
-        "酿酒酵母",
-        "酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 51,
-      "journalScore": 42,
-      "journalQuartile": "Q2",
-      "journalArticleCount": 2,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
-    },
-    {
-      "title": "Temporal accumulation of biogenic amines and the succession of microbial communities during the soybean paste fermentation: Correlation analysis.",
-      "titleZh": "豆酱发酵过程中生物胺的时间积累和微生物群落的演替：相关分析。",
-      "journal": "Food research international (Ottawa, Ont.)",
-      "targetJournal": "全部收录期刊",
-      "issn": "1873-7145",
-      "eissn": "1873-7145",
-      "year": 2026,
-      "date": "2026-09-04",
-      "authors": "Zhang Y, Yang X, Li L.",
-      "doi": "10.1016/j.foodres.2026.120641",
-      "doiUrl": "https://doi.org/10.1016/j.foodres.2026.120641",
-      "pmid": "42914353",
-      "pmidUrl": "https://pubmed.ncbi.nlm.nih.gov/42914353/",
-      "pmcid": "",
-      "abstract": "Soybean paste enjoys favor among consumers for its rich taste and unique flavor profile, but the biogenic amines (BAs) content and microbial community structure during its fermentation process remain unclear. This study aimed to explore the dynamic alterations of BAs, physicochemical properties, and microbial community succession during soybean paste fermentation. The results revealed that the total BA concentration reached the highest level of 238.90 mg·kg-1 on the 14th day of fermentation. A total of seven types of BAs were identified throughout the fermentation stage, with histamine concentration ranking first among all BAs. The production of key BAs like histamine and tyramine can be enhanced by salt concentration, total acid, and amino acid nitrogen. Ligilactobacillus and Staphylococcus were the core genera in the bacterial community, while Aspergillus and Zygosaccharomyces were the main genera in the fungal community. A notable positive correlation was found between Variovorax and Enterococcus and tyramine content, while Histamine and octopamine synthesis was primarily attributed to Exophiala and Ligilactobacillus. These findings will help understand the formation mechanism of BAs that are present in soybean paste, thereby ensuring the safe production of soybean paste.",
-      "abstractZh": "豆酱因其丰富的口感和独特的风味而受到消费者的青睐，但其发酵过程中的生物胺（BAs）含量和微生物群落结构仍不清楚。本研究旨在探讨豆酱发酵过程中BAs、理化性质和微生物群落演替的动态变化。结果表明，发酵第14天，总BA浓度达到最高水平，为238.90 mg·kg-1。整个发酵阶段共鉴定出7种BA，其中组胺浓度居所有BA的首位。盐浓度、总酸和氨基酸氮可以增强组胺和酪胺等关键 BA 的产生。细菌群落中的核心属为 Ligilactobacillus 和 Staphylococcus，真菌群落中的主要属为 Aspergillus 和 Zygosaccharomyces。 Variovorax和肠球菌与酪胺含量之间存在显着的正相关性，而组胺和章鱼胺的合成主要归因于Exophiala和Ligilactobacillus。这些发现将有助于理解其形成机制",
-      "url": "https://doi.org/10.1016/j.foodres.2026.120641",
-      "sourceUrl": "https://doi.org/10.1016/j.foodres.2026.120641",
-      "citationCount": 0,
-      "relevanceScore": 53,
-      "relevanceLevel": "相关",
-      "organismKeywords": [
-        "酵母"
-      ],
-      "technologyKeywords": [
-        "生物制造"
-      ],
-      "mainKeywords": [
-        "生物制造",
-        "酵母"
-      ],
-      "matchedYeast": [
-        "酵母"
-      ],
-      "matchedSynbio": [
-        "生物制造"
-      ],
-      "included": true,
-      "articleScore": 49,
-      "journalScore": 49,
-      "journalQuartile": "Q1",
-      "journalArticleCount": 19,
-      "journalMedianCitationsPerYear": 0,
-      "journalMetricSource": "站内同主题文献动态分区"
     }
   ],
   "updateState": {
     "running": false,
-    "lastMessage": "更新完成，共 689 篇",
-    "lastStartedAt": "2026-12-27T06:46:35.610Z",
-    "lastFinishedAt": "2026-12-27T06:47:22.524Z",
+    "lastMessage": "更新完成，共 688 篇",
+    "lastStartedAt": "2026-12-28T07:37:50.638Z",
+    "lastFinishedAt": "2026-12-28T07:39:16.244Z",
     "nextRunAt": null,
     "progress": 100
   }
